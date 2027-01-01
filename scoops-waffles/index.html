@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scoops &amp; Waffles Cafe — Now Open in Oceanside</title>
+<meta name="description" content="Concept demo: Scoops & Waffles Cafe, Belgian waffles, ice cream and shakes. Now open in Oceanside, NY.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,600&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F8F1E7;--espresso:#3B2A22;--red:#B23A2E;--red-d:#8E2B21;--gold:#D9A441;--ink:#2A1D16;--mut:#7A6558;--card:#FFFDF8;--line:#EADBC8}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Manrope,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.disc{background:var(--espresso);color:#F3E6D3;text-align:center;font-size:13px;font-weight:600;padding:9px 16px}
+nav{position:sticky;top:0;z-index:50;background:rgba(248,241,231,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;gap:28px;padding:14px 0}
+.logo{font-family:'Playfair Display',serif;font-weight:900;font-size:24px;color:var(--espresso);white-space:nowrap}
+.logo em{color:var(--red);font-style:normal}
+.navlinks{display:flex;gap:26px;margin-left:auto;font-weight:700;font-size:15px}
+.navlinks a:hover{color:var(--red)}
+.callbtn{background:var(--red);color:#fff;font-weight:800;padding:11px 22px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 20px rgba(178,58,46,.35)}
+.callbtn:hover{background:var(--red-d)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,24,16,.18),rgba(43,24,16,.06) 38%,rgba(43,24,16,.78) 82%)}
+.heroin{position:relative;z-index:2;padding-top:130px;padding-bottom:64px;width:100%}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:13px;font-weight:800;color:var(--gold)}
+h1{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(48px,8vw,104px);line-height:.98;margin:14px 0 18px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+h1 i{color:#FFD9A8}
+.sub{font-size:clamp(17px,2.2vw,21px);max-width:640px;line-height:1.55;font-weight:600}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{background:var(--red);color:#fff;font-weight:800;padding:16px 30px;border-radius:999px;font-size:16px;box-shadow:0 12px 28px rgba(0,0,0,.35)}
+.btn:hover{background:var(--red-d)}
+.btn.ghost{background:transparent;border:2px solid #fff;box-shadow:none}
+.herometa{margin-top:26px;font-weight:800;font-size:15px;background:rgba(43,24,16,.55);display:inline-block;padding:10px 18px;border-radius:999px}
+.pill{position:absolute;z-index:3;top:22px;right:22px;background:rgba(43,24,16,.72);color:#fff;font-size:12px;font-weight:700;padding:7px 13px;border-radius:999px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:-46px auto 0;position:relative;z-index:5}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 18px 40px rgba(59,42,34,.14)}
+.card b{display:block;font-family:'Playfair Display',serif;font-size:21px;color:var(--espresso);margin-bottom:6px}
+.card p{color:var(--mut);font-weight:600;line-height:1.5;font-size:15px}
+section{padding:96px 0}
+.shead{max-width:720px;margin-bottom:44px}
+h2{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(36px,5vw,58px);line-height:1.05;color:var(--espresso);margin:12px 0 14px}
+h2 i{color:var(--red)}
+.shead p{color:var(--mut);font-size:17px;line-height:1.65;font-weight:600}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 16px 36px rgba(59,42,34,.12);transition:transform .3s}
+.fcard:hover{transform:translateY(-6px)}
+.fcard .ph{position:relative;height:260px;overflow:hidden}
+.fcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.fcard:hover .ph img{transform:scale(1.06)}
+.price{position:absolute;top:16px;right:16px;background:var(--red);color:#fff;font-weight:800;padding:8px 14px;border-radius:999px;font-size:14px}
+.tag{position:absolute;top:16px;left:16px;background:rgba(43,24,16,.75);color:#fff;font-weight:700;padding:7px 12px;border-radius:999px;font-size:12px}
+.fbody{padding:24px}
+.fbody h3{font-family:'Playfair Display',serif;font-size:25px;color:var(--espresso);margin-bottom:8px}
+.fbody p{color:var(--mut);line-height:1.6;font-weight:600;font-size:15px}
+.menu{background:var(--espresso);color:#F6EBDA}
+.menu h2{color:#FFF7EA}.menu .shead p{color:#D8C3AC}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.tab{border:2px solid #6B4E3D;background:transparent;color:#F6EBDA;font-family:Manrope;font-weight:800;font-size:15px;padding:11px 22px;border-radius:999px;cursor:pointer}
+.tab.on{background:var(--red);border-color:var(--red);color:#fff}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mitem{background:#4A352A;border:1px solid #5E4436;border-radius:20px;overflow:hidden}
+.mitem img{height:170px;width:100%;object-fit:cover}
+.mitem .mb{padding:20px}
+.mitem h3{font-family:'Playfair Display',serif;font-size:22px;margin-bottom:6px}
+.mitem p{color:#D8C3AC;font-weight:600;line-height:1.55;font-size:14.5px}
+.mitem .mp{color:var(--gold);font-weight:800;margin-top:10px}
+.note{margin-top:26px;color:#D8C3AC;font-weight:600;font-size:14px}
+.story{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.story .ph{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 24px 50px rgba(59,42,34,.25)}
+.story .ph img{height:560px;width:100%;object-fit:cover}
+.stamp{position:absolute;bottom:22px;left:22px;background:var(--red);color:#fff;font-weight:800;padding:12px 18px;border-radius:14px;transform:rotate(-3deg);box-shadow:0 12px 26px rgba(0,0,0,.35)}
+.route{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:28px;box-shadow:0 14px 32px rgba(59,42,34,.1)}
+.route .r{display:flex;align-items:center;gap:16px;font-weight:800;color:var(--espresso);font-size:17px;flex-wrap:wrap}
+.route .arr{color:var(--red);font-size:26px}
+.route p{color:var(--mut);font-weight:600;margin-top:8px;line-height:1.55}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gal figure{border-radius:18px;overflow:hidden;cursor:pointer;position:relative}
+.gal img{height:240px;width:100%;object-fit:cover;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.06)}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:rgba(43,24,16,.78);color:#fff;font-size:12.5px;font-weight:700;padding:6px 11px;border-radius:999px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why .card{box-shadow:none}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.vcard{border-radius:26px;padding:38px;background:var(--card);border:1px solid var(--line)}
+.vcard.dark{background:var(--red);color:#fff;border:none}
+.vcard h3{font-family:'Playfair Display',serif;font-size:32px;margin-bottom:12px}
+.vcard p{font-weight:600;line-height:1.65;opacity:.92}
+.vcard .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.vcard .btn{padding:13px 24px;font-size:15px}
+.vcard.dark .btn{background:#fff;color:var(--red-d)}
+.vcard.dark .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.vcard .btn.ghost{border-color:var(--espresso);color:var(--espresso)}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-bottom:14px}
+.faq summary{font-weight:800;color:var(--espresso);cursor:pointer;font-size:17px}
+.faq p{color:var(--mut);font-weight:600;line-height:1.65;margin-top:10px}
+.final{position:relative;color:#fff;text-align:center;padding:140px 0}
+.final img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.final::after{content:'';position:absolute;inset:0;background:rgba(43,24,16,.62)}
+.final .wrap{position:relative;z-index:2}
+.final h2{color:#fff;font-size:clamp(42px,6.5vw,76px)}
+.final p{font-weight:600;font-size:18px;max-width:560px;margin:0 auto 30px;line-height:1.6}
+footer{background:var(--espresso);color:#E9D8C2;padding:64px 0 0}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;padding-bottom:44px}
+footer .logo{color:#FFF7EA;font-size:30px}
+footer p,footer a{font-weight:600;line-height:1.8;color:#D8C3AC}
+footer h4{color:#FFF7EA;margin-bottom:12px;font-size:16px}
+.fbot{border-top:1px solid #5E4436;padding:20px 0;font-size:13.5px;font-weight:600;color:#C9AE94;text-align:center}
+.lb{position:fixed;inset:0;background:rgba(20,12,8,.92);z-index:99;display:none;align-items:center;justify-content:center;padding:24px}
+.lb.open{display:flex}.lb img{max-height:88vh;border-radius:18px}
+.rv{opacity:1;transform:none}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.wrap{padding:0 20px}.cards,.feat,.mgrid,.why{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}.story,.visit,.fgrid{grid-template-columns:1fr}.navlinks{display:none}section{padding:64px 0}}
+@media(max-width:560px){.cards,.feat,.mgrid,.why,.gal{grid-template-columns:1fr}.logo{font-size:19px}.callbtn{padding:9px 16px;font-size:14px}.navin{gap:12px}.hero{min-height:82vh}.heroin{padding-top:100px;padding-bottom:84px}.cards{margin-top:-64px}.ctas .btn{flex:1;text-align:center}}
+</style></head><body>
+<div class="disc">Independent concept redesign — not affiliated with Scoops &amp; Waffles Cafe. Photos are illustrative.</div>
+<nav><div class="wrap navin">
+<a class="logo" href="#">Scoops <em>&amp;</em> Waffles</a>
+<div class="navlinks"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></div>
+<a class="callbtn" href="tel:+15165846777" style="margin-left:auto">Call to Order</a>
+</div></nav>
+
+<header class="hero">
+<img class="bg" src="assets/hero.jpg" alt="Belgian waffle with ice cream and strawberries">
+<span class="pill">Illustrative photo</span>
+<div class="wrap heroin">
+<p class="eyebrow">Now open in Oceanside</p>
+<h1>One scoop.<br><i>Two sweet homes.</i></h1>
+<p class="sub">Warm Belgian waffles, generous scoops, shakes and Italian ice. Our second home is now open on Long Beach Road in Oceanside.</p>
+<div class="ctas"><a class="btn" href="tel:+15165846777">Call to Order</a><a class="btn ghost" href="#menu">See the Menu</a></div>
+<div><span class="herometa">Now open in Oceanside · 2791 Long Beach Rd · Soft opening Dec 26, 2026</span></div>
+</div></header>
+
+<div class="wrap cards">
+<div class="card rv"><b>Opened Dec 26, 2026</b><p>Soft opening of our second location in Oceanside.</p></div>
+<div class="card rv"><b>2791 Long Beach Rd</b><p>Oceanside, NY — our new home.</p></div>
+<div class="card rv"><b>Ice Cream, Waffles, Shakes</b><p>Belgian waffles, scoops, shakes and Italian ice.</p></div>
+<div class="card rv"><b>67 Berry Hill Rd</b><p>Syosset, NY — where it all started.</p></div>
+</div>
+
+<section><div class="wrap">
+<div class="shead rv"><p class="eyebrow" style="color:var(--red)">Customer favourites</p><h2>Warm waffle. <i>Cold scoop.</i></h2><p>The combination people come back for, now in two Long Island towns.</p></div>
+<div class="feat">
+<article class="fcard rv"><div class="ph"><img src="assets/hero.jpg" alt="Belgian waffle with ice cream"><span class="tag">Signature</span></div><div class="fbody"><h3>Belgian Waffle &amp; Ice Cream</h3><p>Golden brown Belgian waffle served warm with your choice of ice cream and toppings.</p></div></article>
+<article class="fcard rv"><div class="ph"><img src="assets/hotchoc.jpg" alt="Belgian hot chocolate"><span class="price">$4*</span><span class="tag">Cozy pick</span></div><div class="fbody"><h3>Belgian Hot Chocolate</h3><p>Rich and warm. Add a fresh cookie for $5*, or make it a combo with a Belgian waffle for $10*.</p></div></article>
+<article class="fcard rv"><div class="ph"><img src="assets/shake.png" alt="Milkshake with whipped cream"><span class="tag">Thick &amp; creamy</span></div><div class="fbody"><h3>Shakes</h3><p>Classic shakes made to order. Ask in store for today's flavours.</p></div></article>
+</div>
+<p class="note" style="color:var(--mut)">* Prices from the cafe's own Instagram menu post. Please confirm current prices in store.</p>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+<div class="shead rv"><p class="eyebrow">The menu</p><h2>Sweet, <i>simple, yours.</i></h2><p>Build it your way: pick a waffle, pick a scoop, add your toppings.</p></div>
+<div class="tabs" role="tablist">
+<button class="tab on" data-f="all">All</button><button class="tab" data-f="waffles">Waffles</button><button class="tab" data-f="scoops">Scoops &amp; Ice</button><button class="tab" data-f="drinks">Shakes &amp; Hot</button>
+</div>
+<div class="mgrid" id="mgrid">
+<article class="mitem" data-c="waffles"><img src="assets/hero.jpg" alt="Belgian waffle with ice cream"><div class="mb"><h3>Belgian Waffle &amp; Ice Cream</h3><p>Warm golden waffle with a scoop on top and your choice of toppings.</p></div></article>
+<article class="mitem" data-c="waffles"><img src="assets/sundae.jpg" alt="Waffle sundae with fruit and whipped cream"><div class="mb"><h3>Waffle Sundae</h3><p>Waffle loaded with fruit, whipped cream and chocolate sauce.</p></div></article>
+<article class="mitem" data-c="scoops"><img src="assets/scoops.jpg" alt="Ice cream cones"><div class="mb"><h3>Ice Cream Scoops</h3><p>Flavours like cookies &amp; cream, chocolate chip cookie dough, chocolate raspberry truffle and graham central station.</p></div></article>
+<article class="mitem" data-c="scoops"><img src="assets/italianice.jpg" alt="Italian ice scoops in a cup"><div class="mb"><h3>Italian Ice</h3><p>Light, fruity and refreshing. Ask for today's flavours.</p></div></article>
+<article class="mitem" data-c="drinks"><img src="assets/shake.png" alt="Milkshake"><div class="mb"><h3>Shakes</h3><p>Thick shakes topped with whipped cream.</p></div></article>
+<article class="mitem" data-c="drinks"><img src="assets/hotchoc.jpg" alt="Belgian hot chocolate"><div class="mb"><h3>Belgian Hot Chocolate</h3><p>With fresh cookie $5*, or with Belgian waffle $10*.</p><p class="mp">$4*</p></div></article>
+</div>
+<p class="note">* Hot chocolate prices from the cafe's Instagram menu post — owner to confirm. Other prices to be confirmed by the owner. Photos illustrative.</p>
+</div></section>
+
+<section id="story"><div class="wrap story">
+<div class="ph rv"><img src="assets/sundae.jpg" alt="Waffle sundae"><span class="stamp">Opened Dec 26, 2026</span></div>
+<div class="rv"><p class="eyebrow" style="color:var(--red)">Our story</p>
+<h2>Syosset loved it. <i>Oceanside, you're next.</i></h2>
+<p style="color:var(--mut);font-weight:600;line-height:1.7;font-size:17px">Scoops &amp; Waffles started on Berry Hill Road in Syosset with one simple idea: a warm Belgian waffle deserves a proper scoop of ice cream. On December 26, 2026, we opened our second home in Oceanside — same waffles, same scoops, new neighbourhood.</p>
+<div class="route"><div class="r"><span>Syosset</span><span class="arr">→</span><span>Oceanside</span></div><p>67 Berry Hill Rd, Syosset → 2791 Long Beach Rd, Oceanside. Two homes, one sweet idea.</p></div>
+</div></div></section>
+
+<section id="gallery" style="padding-top:0"><div class="wrap">
+<div class="shead rv"><p class="eyebrow" style="color:var(--red)">Gallery</p><h2>Too good <i>to scroll past.</i></h2></div>
+<div class="gal">
+<figure><img src="assets/hero.jpg" alt="Waffle with ice cream"><figcaption>Waffle &amp; scoop · illustrative</figcaption></figure>
+<figure><img src="assets/sundae.jpg" alt="Waffle sundae"><figcaption>Waffle sundae · illustrative</figcaption></figure>
+<figure><img src="assets/shake.png" alt="Shake"><figcaption>Shake · illustrative</figcaption></figure>
+<figure><img src="assets/hotchoc.jpg" alt="Hot chocolate"><figcaption>Hot chocolate · illustrative</figcaption></figure>
+<figure><img src="assets/scoops.jpg" alt="Ice cream cones"><figcaption>Scoops · illustrative</figcaption></figure>
+<figure><img src="assets/italianice.jpg" alt="Italian ice"><figcaption>Italian ice · illustrative</figcaption></figure>
+<figure><img src="assets/sundae.jpg" alt="Waffle with fruit"><figcaption>Fruit waffle · illustrative</figcaption></figure>
+<figure><img src="assets/hero.jpg" alt="Strawberry waffle"><figcaption>Strawberry waffle · illustrative</figcaption></figure>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="shead rv"><p class="eyebrow" style="color:var(--red)">Why Scoops &amp; Waffles</p><h2>Made fresh. <i>Served warm.</i></h2></div>
+<div class="why">
+<div class="card rv"><b>Warm + cold</b><p>Fresh Belgian waffle with a cold scoop on top. The best of both.</p></div>
+<div class="card rv"><b>Your way</b><p>Pick your flavour, pick your toppings, make it yours.</p></div>
+<div class="card rv"><b>Two locations</b><p>Syosset and now Oceanside — closer to more sweet tooths.</p></div>
+<div class="card rv"><b>For everyone</b><p>Waffles, scoops, shakes, Italian ice and hot chocolate.</p></div>
+</div></div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap">
+<div class="shead rv"><p class="eyebrow" style="color:var(--red)">Visit us</p><h2>Two homes. <i>Pick yours.</i></h2></div>
+<div class="visit">
+<div class="vcard dark rv"><h3>Oceanside — New</h3><p>2791 Long Beach Rd, Oceanside, NY<br>Soft opening December 26, 2026.<br>For today's hours, please call or check Instagram.</p>
+<div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Scoops+%26+Waffles+2791+Long+Beach+Rd+Oceanside+NY" target="_blank" rel="noopener">Get Directions</a><a class="btn ghost" href="https://www.instagram.com/scoops_and_waffles_syosset" target="_blank" rel="noopener">Instagram</a></div></div>
+<div class="vcard rv"><h3>Syosset — First Home</h3><p>67 Berry Hill Rd, Syosset, NY<br>Phone: <a href="tel:+15165846777" style="font-weight:800">(516) 584-6777</a><br>Hours vary by day — please call to confirm.</p>
+<div class="acts"><a class="btn" href="tel:+15165846777">Call Syosset</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Scoops+%26+Waffles+67+Berry+Hill+Rd+Syosset+NY" target="_blank" rel="noopener">Get Directions</a></div></div>
+</div></div></section>
+
+<section class="faq" style="padding-top:0"><div class="wrap" style="max-width:820px">
+<div class="shead rv"><p class="eyebrow" style="color:var(--red)">Good to know</p><h2>Questions, <i>answered.</i></h2></div>
+<details><summary>Where is the new location?</summary><p>2791 Long Beach Rd, Oceanside, NY. It soft-opened on December 26, 2026. Our first home is at 67 Berry Hill Rd, Syosset, NY.</p></details>
+<details><summary>What do you serve?</summary><p>Belgian waffles with ice cream, waffle sundaes, ice cream scoops, Italian ice, shakes and Belgian hot chocolate.</p></details>
+<details><summary>What are the prices?</summary><p>Belgian hot chocolate is $4*, with a fresh cookie $5*, or with a Belgian waffle $10* (*from our Instagram menu post, please confirm in store). Full menu prices will be added by the owner.</p></details>
+<details><summary>What are your hours?</summary><p>Hours vary by location and day. Please call (516) 584-6777 or check our Instagram @scoops_and_waffles_syosset for today's hours.</p></details>
+</div></section>
+
+<section class="final"><img class="bg" src="assets/hero.jpg" alt="">
+<div class="wrap"><p class="eyebrow">Now open in Oceanside</p><h2>Come hungry.<br><i style="color:#FFD9A8">Leave smiling.</i></h2>
+<p>Warm waffle, cold scoop, two Long Island homes. See you at the counter.</p>
+<a class="btn" href="tel:+15165846777">Call to Order</a></div></section>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><p class="logo">Scoops <em style="color:var(--gold);font-style:normal">&amp;</em> Waffles</p><p>Belgian waffles, ice cream, shakes and Italian ice.<br>Syosset &amp; Oceanside, Long Island.</p></div>
+<div><h4>Visit</h4><p>2791 Long Beach Rd, Oceanside, NY<br>67 Berry Hill Rd, Syosset, NY<br><a href="tel:+15165846777">(516) 584-6777</a></p></div>
+<div><h4>Follow</h4><p><a href="https://www.instagram.com/scoops_and_waffles_syosset" target="_blank" rel="noopener">Instagram @scoops_and_waffles_syosset</a><br><a href="#menu">Menu</a><br><a href="#visit">Locations</a></p></div>
+</div>
+<div class="fbot">Independent concept redesign — not affiliated with Scoops &amp; Waffles Cafe. Photos illustrative, prices marked * to be confirmed by owner.</div>
+</div></footer>
+
+<div class="lb" id="lb"><img id="lbimg" alt="Gallery photo"></div>
+<script>
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');const f=t.dataset.f;document.querySelectorAll('.mitem').forEach(m=>m.style.display=(f==='all'||m.dataset.c===f)?'':'none')});
+const lb=document.getElementById('lb'),li=document.getElementById('lbimg');
+document.querySelectorAll('.gal figure').forEach(f=>f.onclick=()=>{li.src=f.querySelector('img').src;lb.classList.add('open')});
+lb.onclick=()=>lb.classList.remove('open');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script></body></html>
