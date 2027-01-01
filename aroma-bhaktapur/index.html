@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aroma Cloud Kitchen, Bhaktapur — Taste That Comes To You</title>
+<meta name="description" content="Concept demo: Aroma Cloud Kitchen, Radhe Radhe, Bhaktapur. Free delivery inside Bhaktapur, open daily 7 AM–2 AM. Order on WhatsApp 9717307321.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,600;1,700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F8F1E7;--maroon:#43140F;--espresso:#3B2A22;--flame:#D9480F;--flame-d:#B93A0A;--ink:#2A1A12;--mut:#7A5F50;--card:#FFFDF8;--line:#EADBC8}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Manrope,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.disc{background:var(--maroon);color:#F6E3CE;text-align:center;font-size:13px;font-weight:700;padding:9px 16px}
+nav{position:sticky;top:0;z-index:50;background:rgba(248,241,231,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;gap:28px;padding:14px 0}
+.logo{font-family:'Playfair Display',serif;font-weight:900;font-size:26px;color:var(--maroon);white-space:nowrap;line-height:1}
+.logo small{display:block;font-family:Manrope;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-top:3px}
+.logo em{color:var(--flame);font-style:normal}
+.navlinks{display:flex;gap:26px;margin-left:auto;font-weight:700;font-size:15px}
+.navlinks a:hover{color:var(--flame)}
+.callbtn{background:var(--flame);color:#fff;font-weight:800;padding:11px 22px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 20px rgba(217,72,15,.35)}
+.callbtn:hover{background:var(--flame-d)}
+.hero{position:relative;min-height:90vh;display:flex;align-items:flex-end;color:#fff}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 58%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(46,13,8,.78),rgba(46,13,8,.34) 55%,rgba(46,13,8,.06)),linear-gradient(180deg,rgba(46,13,8,.28),rgba(46,13,8,.05) 38%,rgba(46,13,8,.82) 88%)}
+.heroin{position:relative;z-index:2;padding-top:140px;padding-bottom:70px;width:100%}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#FFB27A}
+h1{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(50px,8vw,106px);line-height:.98;margin:14px 0 18px;text-shadow:0 4px 30px rgba(0,0,0,.4)}
+h1 i{color:#FFB27A}
+.sub{font-size:clamp(17px,2.2vw,21px);max-width:650px;line-height:1.55;font-weight:600}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{background:var(--flame);color:#fff;font-weight:800;padding:16px 30px;border-radius:999px;font-size:16px;box-shadow:0 12px 28px rgba(0,0,0,.35);display:inline-block}
+.btn:hover{background:var(--flame-d)}
+.btn.ghost{background:rgba(46,13,8,.25);border:2px solid #fff;box-shadow:none}
+.herometa{margin-top:26px;font-weight:800;font-size:15px;background:rgba(46,13,8,.6);display:inline-block;padding:10px 18px;border-radius:999px}
+.pill{position:absolute;z-index:3;top:22px;right:22px;background:rgba(46,13,8,.72);color:#fff;font-size:12px;font-weight:700;padding:7px 13px;border-radius:999px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:-48px auto 0;position:relative;z-index:5}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 18px 40px rgba(59,42,34,.14)}
+.card b{display:block;font-family:'Playfair Display',serif;font-size:21px;color:var(--maroon);margin-bottom:6px}
+.card p{color:var(--mut);font-weight:600;line-height:1.5;font-size:15px}
+section{padding:96px 0}
+.shead{max-width:740px;margin-bottom:44px}
+h2{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(36px,5vw,58px);line-height:1.05;color:var(--maroon);margin:12px 0 14px}
+h2 i{color:var(--flame)}
+.shead p{color:var(--mut);font-size:17px;line-height:1.65;font-weight:600}
+.kick{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--flame)}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 16px 36px rgba(59,42,34,.12);transition:transform .3s;display:flex;flex-direction:column}
+.fcard:hover{transform:translateY(-6px)}
+.ph{position:relative;height:260px;overflow:hidden;flex:none}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .5s}
+.fcard:hover .ph img{transform:scale(1.05)}
+.price{position:absolute;top:16px;right:16px;background:var(--flame);color:#fff;font-weight:800;padding:8px 14px;border-radius:999px;font-size:14px;box-shadow:0 8px 18px rgba(0,0,0,.3)}
+.tag{position:absolute;top:16px;left:16px;background:rgba(46,13,8,.78);color:#fff;font-weight:700;padding:7px 12px;border-radius:999px;font-size:12px}
+.fbody{padding:24px;display:flex;flex-direction:column;flex:1}
+.fbody h3{font-family:'Playfair Display',serif;font-size:25px;color:var(--maroon);margin-bottom:8px}
+.fbody p{color:var(--mut);line-height:1.6;font-weight:600;font-size:15px;flex:1}
+.order{margin-top:18px;align-self:flex-start;background:var(--maroon);color:#fff;font-weight:800;padding:11px 20px;border-radius:999px;font-size:14.5px}
+.order:hover{background:var(--flame)}
+.menu{background:var(--maroon);color:#F6EBDA}
+.menu h2{color:#FFF7EA}.menu h2 i{color:#FFB27A}.menu .shead p{color:#E3C9B2}.menu .kick{color:#FFB27A}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.tab{border:2px solid #7A4038;background:transparent;color:#F6EBDA;font-family:Manrope;font-weight:800;font-size:15px;padding:11px 22px;border-radius:999px;cursor:pointer}
+.tab:hover{border-color:#FFB27A}
+.tab.on{background:var(--flame);border-color:var(--flame);color:#fff}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mitem{background:#541D15;border:1px solid #6E3226;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.mitem.hide{display:none}
+.mitem .ph{height:200px}
+.mitem .mb{padding:20px;display:flex;flex-direction:column;flex:1}
+.mitem h3{font-family:'Playfair Display',serif;font-size:22px;margin-bottom:6px;color:#FFF7EA}
+.mitem p{color:#E3C9B2;font-weight:600;line-height:1.55;font-size:14.5px;flex:1}
+.mrow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.mp{background:var(--flame);color:#fff;font-weight:800;padding:7px 13px;border-radius:999px;font-size:14px;white-space:nowrap}
+.morder{font-weight:800;color:#FFB27A;font-size:14.5px;white-space:nowrap}
+.morder:hover{color:#fff}
+.note{margin-top:26px;color:#E3C9B2;font-weight:600;font-size:14px;line-height:1.6}
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.story .ph{height:520px;border-radius:26px;box-shadow:0 24px 50px rgba(59,42,34,.22)}
+.story p{color:var(--mut);font-size:17px;line-height:1.7;font-weight:600;margin-bottom:16px}
+.story p strong{color:var(--maroon)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 15px;font-weight:800;font-size:13.5px;color:var(--maroon)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gal button{border:0;padding:0;border-radius:20px;overflow:hidden;cursor:pointer;position:relative;height:250px;background:var(--maroon)}
+.gal img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .5s}
+.gal button:hover img{transform:scale(1.06)}
+.gal span{position:absolute;left:14px;bottom:12px;background:rgba(46,13,8,.78);color:#fff;font-family:Manrope;font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why .card{box-shadow:none}
+.visit{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.vrow{padding:18px 0;border-bottom:1px solid var(--line)}
+.vrow:first-child{padding-top:0}
+.vrow b{display:block;font-family:'Playfair Display',serif;font-size:20px;color:var(--maroon);margin-bottom:4px}
+.vrow p,.vrow a{color:var(--mut);font-weight:600;line-height:1.6;font-size:15.5px}
+.vrow a:hover{color:var(--flame)}
+.bigorder{background:var(--maroon);color:#F6EBDA;border-radius:26px;padding:34px}
+.bigorder h3{font-family:'Playfair Display',serif;font-size:30px;color:#FFF7EA;margin-bottom:10px;line-height:1.15}
+.bigorder p{color:#E3C9B2;font-weight:600;line-height:1.65;margin-bottom:22px}
+.bigorder .btn{display:block;text-align:center;margin-bottom:12px}
+.bigorder .btn.ghost{margin-bottom:0}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-bottom:12px}
+.faq summary{font-weight:800;font-size:16.5px;color:var(--maroon);cursor:pointer}
+.faq p{color:var(--mut);font-weight:600;line-height:1.65;margin-top:10px;font-size:15.5px}
+.final{position:relative;color:#fff;text-align:center;padding:150px 0}
+.final img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.final::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,13,8,.55),rgba(46,13,8,.78))}
+.final .wrap{position:relative;z-index:2}
+.final h2{color:#fff;font-size:clamp(40px,6vw,72px)}
+.final h2 i{color:#FFB27A}
+.final p{font-size:18px;font-weight:600;max-width:600px;margin:0 auto 30px;line-height:1.6}
+footer{background:var(--maroon);color:#E3C9B2;padding:56px 0 0}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px}
+footer .logo{color:#FFF7EA}footer .logo small{color:#C9A58C}
+footer p,footer a{font-weight:600;line-height:1.7;font-size:15px}
+footer a{display:block}footer a:hover{color:#FFB27A}
+footer h4{color:#FFF7EA;font-family:'Playfair Display',serif;font-size:18px;margin-bottom:12px}
+.fdisc{border-top:1px solid #6E3226;text-align:center;padding:16px;font-size:13px;font-weight:700}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(30,8,5,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:24px}
+.lb.open{display:flex}
+.lb img{max-width:min(1000px,94vw);max-height:78vh;border-radius:16px;object-fit:contain}
+.lb figcaption{color:#F6EBDA;font-weight:800;margin-top:16px;text-align:center}
+.lb button{position:absolute;top:18px;right:18px;background:var(--flame);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:20px;font-weight:800;cursor:pointer}
+html.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+html.js .rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .wrap{padding:0 20px}.navlinks{display:none}section{padding:64px 0}
+ .cards{grid-template-columns:1fr 1fr}.feat,.mgrid,.gal{grid-template-columns:1fr 1fr}
+ .story,.vgrid{grid-template-columns:1fr;gap:34px}.story .ph{height:360px}
+ .why{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr}
+ .hero{min-height:86vh}.hero img.bg{object-position:62% 58%}
+}
+@media(max-width:560px){
+ .cards,.feat,.mgrid,.gal,.why{grid-template-columns:1fr}
+ .ph{height:240px}.mitem .ph{height:210px}.gal button{height:230px}
+ .callbtn{padding:10px 13px;font-size:13px}.logo{font-size:21px}.logo small{font-size:9px;letter-spacing:.08em}.navin{gap:12px}
+ .herometa{border-radius:16px;line-height:1.5}.heroin{padding-bottom:96px}.cards{margin-top:-30px}.final{padding:100px 0}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}*{transition:none!important;animation:none!important}
+ html.js .rv{opacity:1;transform:none}
+}
+</style></head><body>
+<div class="disc">Independent concept redesign — not affiliated with Aroma. Photos are illustrative.</div>
+<nav><div class="wrap navin">
+<a class="logo" href="#top">Aroma<em>.</em><small>Cloud Kitchen · Bhaktapur</small></a>
+<div class="navlinks"><a href="#combos">Combos</a><a href="#menu">Menu</a><a href="#story">Our Kitchen</a><a href="#gallery">Gallery</a><a href="#order">Order</a></div>
+<a class="callbtn" href="https://wa.me/9779717307321?text=Hi%20Aroma%2C%20I%20want%20to%20order" target="_blank" rel="noopener">Order on WhatsApp</a>
+</div></nav>
+
+<header class="hero" id="top">
+<img class="bg" src="assets/momo.jpg" alt="Steamed momo with red chutney in a wooden bowl (illustrative photo)">
+<span class="pill">Illustrative photo</span>
+<div class="wrap heroin">
+<p class="eyebrow">Radhe Radhe · Bhaktapur · Free delivery</p>
+<h1>Taste that<br>comes <i>to you.</i></h1>
+<p class="sub">Jhol momo, biryani, pizza, burgers, curry and cakes — many cuisines from one cloud kitchen in Bhaktapur, delivered free inside Bhaktapur. Open every day, 7 AM to 2 AM.</p>
+<div class="ctas">
+<a class="btn" href="https://wa.me/9779717307321?text=Hi%20Aroma%2C%20I%20want%20to%20order" target="_blank" rel="noopener">Order on WhatsApp</a>
+<a class="btn ghost" href="#menu">See the Combos</a>
+</div>
+<p class="herometa">Free delivery inside Bhaktapur · Open daily 7 AM–2 AM · 9717307321</p>
+</div></header>
+
+<div class="wrap cards">
+<div class="card"><b>Free delivery</b><p>Inside Bhaktapur. Aroma delivers only within Bhaktapur, so your food reaches you hot.</p></div>
+<div class="card"><b>Open till 2 AM</b><p>Every day from 7 AM to 2 AM — late-night hunger in Bhaktapur is covered.</p></div>
+<div class="card"><b>Radhe Radhe</b><p>Aroma Cloud Kitchen, Radhe Radhe, Bhaktapur. Food, drinks and cakes.</p></div>
+<div class="card"><b>Order in seconds</b><p>WhatsApp or call 9717307321 / 9717307320 and your combo is on its way.</p></div>
+</div>
+
+<section id="combos"><div class="wrap">
+<div class="shead rv"><p class="kick">Most loved</p><h2>Combos people <i>order again.</i></h2>
+<p>Big sharing combos built for family, friends and full stomachs. Prices are from Aroma's own posts — please confirm when you order.*</p></div>
+<div class="feat">
+<article class="fcard rv"><div class="ph"><img src="assets/momo2.jpg" alt="Steamed momo plate with chutney (illustrative photo)"><span class="tag">Sharing combo</span><span class="price">Rs 1,800*</span></div>
+<div class="fbody"><h3>Bhok Mari Combo</h3><p>1L Coke, 2 plates jhol momo (chicken or buff), paneer butter masala, 2 butter naan, 1 chicken crunchy burger and pastry.</p>
+<a class="order" href="https://wa.me/9779717307321?text=Hi%20Aroma%2C%20I%20want%20the%20Bhok%20Mari%20Combo%20(Rs%201%2C800)" target="_blank" rel="noopener">Order this combo</a></div></article>
+<article class="fcard rv"><div class="ph"><img src="assets/pizza.jpg" alt="Chicken pizza on a wooden board (illustrative photo)"><span class="tag">Family favourite</span><span class="price">Rs 1,550*</span></div>
+<div class="fbody"><h3>Full Combo</h3><p>Chicken pizza, 6 hot wings, 2 plates chicken jhol momo, pastry and 1L Coke. One order, everybody happy.</p>
+<a class="order" href="https://wa.me/9779717307321?text=Hi%20Aroma%2C%20I%20want%20the%20Full%20Combo%20(Rs%201%2C550)" target="_blank" rel="noopener">Order this combo</a></div></article>
+<article class="fcard rv"><div class="ph"><img src="assets/biryani2.jpg" alt="Chicken biryani bowl with raita and salad (illustrative photo)"><span class="tag">For one, fully loaded</span><span class="price">Rs 999*</span></div>
+<div class="fbody"><h3>Solo Feast</h3><p>Your pick — biryani, pizza, curry with garlic naan and rice, or Chinese fried rice with chicken chilly. Pastry included.</p>
+<a class="order" href="https://wa.me/9779717307321?text=Hi%20Aroma%2C%20I%20want%20a%20Solo%20Feast%20(Rs%20999)" target="_blank" rel="noopener">Order this combo</a></div></article>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+<div class="shead rv"><p class="kick">The combo menu</p><h2>Pick your <i>feast.</i></h2>
+<p>Every combo below is from Aroma's recent posts. Tap a category, pick a combo, and order on WhatsApp in one tap.</p></div>
+<div class="tabs" role="tablist" aria-label="Combo categories">
+<button class="tab on" data-f="all">All combos</button>
+<button class="tab" data-f="combos">Big Combos</button>
+<button class="tab" data-f="family">Family &amp; Friends</button>
+<button class="tab" data-f="solo">Solo &amp; Mini Deals</button>
+</div>
+<div class="mgrid" id="mgrid"></div>
+<p class="note">* Prices and combo contents are taken from Aroma's Instagram posts in December 2026 and may change — the owner will confirm the final price on WhatsApp. Food photos are illustrative stock photos, not Aroma's own food.</p>
+</div></section>
+
+<section id="story"><div class="wrap story">
+<div class="ph rv"><img src="assets/tandoori2.jpg" alt="Grilled tandoori chicken pieces with onion salad (illustrative photo)"></div>
+<div class="rv"><p class="kick">Our kitchen</p><h2>Many cuisines.<br><i>One kitchen.</i></h2>
+<p>Aroma is a <strong>cloud kitchen in Radhe Radhe, Bhaktapur</strong> — no dining hall, no waiting for a table. The kitchen cooks, packs and sends the food straight to your home.</p>
+<p>That is why the menu can be so wide: <strong>jhol momo next to pizza, biryani next to burgers, butter chicken next to chocolate cake.</strong> Aroma says its kitchen covers many cuisines, and the combos prove it — one order can feed the momo lover, the pizza lover and the cake lover at the same table.</p>
+<p>And because it is Bhaktapur only, <strong>delivery inside Bhaktapur is free</strong>, from 7 in the morning until 2 at night.</p>
+<div class="chips"><span class="chip">Jhol Momo</span><span class="chip">Biryani</span><span class="chip">Pizza</span><span class="chip">Burgers</span><span class="chip">Curry &amp; Naan</span><span class="chip">Hot Wings</span><span class="chip">Cakes &amp; Pastry</span><span class="chip">Drinks</span></div>
+</div></div></section>
+
+<section id="gallery" style="padding-top:0"><div class="wrap">
+<div class="shead rv"><p class="kick">Gallery</p><h2>From the <i>kitchen.</i></h2>
+<p>Illustrative photos of the dishes Aroma is known for. Tap any photo to see it big.</p></div>
+<div class="gal">
+<button data-cap="Jhol momo — illustrative photo"><img src="assets/momo.jpg" alt="Momo with chutney (illustrative photo)"><span>Jhol Momo</span></button>
+<button data-cap="Chicken biryani — illustrative photo"><img src="assets/biryani2.jpg" alt="Chicken biryani (illustrative photo)"><span>Biryani</span></button>
+<button data-cap="Chicken pizza — illustrative photo"><img src="assets/pizza.jpg" alt="Chicken pizza (illustrative photo)"><span>Pizza</span></button>
+<button data-cap="Paneer butter masala — illustrative photo"><img src="assets/paneer2.jpg" alt="Paneer butter masala (illustrative photo)"><span>Paneer Butter Masala</span></button>
+<button data-cap="Hot wings — illustrative photo"><img src="assets/wings.jpg" alt="Hot wings plate (illustrative photo)"><span>Hot Wings</span></button>
+<button data-cap="Chocolate cake — illustrative photo"><img src="assets/cake.jpg" alt="Chocolate cake slice (illustrative photo)"><span>Cakes &amp; Pastry</span></button>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="shead rv"><p class="kick">Why Aroma</p><h2>Made for <i>Bhaktapur.</i></h2></div>
+<div class="why">
+<div class="card rv"><b>Free delivery</b><p>Delivery is free inside Bhaktapur — no extra charge on top of your combo.</p></div>
+<div class="card rv"><b>Till 2 AM</b><p>Open daily 7 AM–2 AM. Dinner, midnight snack or early breakfast, one kitchen.</p></div>
+<div class="card rv"><b>Combos for every group</b><p>Solo feast at Rs 999* to family packs for the whole table — Coke and pastry included in most.</p></div>
+<div class="card rv"><b>One WhatsApp away</b><p>No app, no sign-up. Message 9717307321, confirm your combo, food comes to you.</p></div>
+</div></div></section>
+
+<section class="visit" id="order"><div class="wrap vgrid">
+<div class="rv"><p class="kick">Visit &amp; order</p><h2>Order <i>tonight.</i></h2>
+<div class="vrow"><b>Kitchen</b><p>Aroma Cloud Kitchen, Radhe Radhe, Bhaktapur, Nepal.<br>Delivery only inside Bhaktapur — free delivery.</p></div>
+<div class="vrow"><b>Hours</b><p>Open daily, 7 AM – 2 AM.</p></div>
+<div class="vrow"><b>Call / WhatsApp</b><p><a href="tel:+9779717307321">9717307321</a> · <a href="tel:+9779717307320">9717307320</a></p></div>
+<div class="vrow"><b>Follow</b><p><a href="https://www.instagram.com/aroma.bhaktapur/" target="_blank" rel="noopener">Instagram @aroma.bhaktapur</a> · <a href="https://www.facebook.com/Aroma.np" target="_blank" rel="noopener">Facebook Aroma.np</a></p></div>
+</div>
+<div class="bigorder rv"><h3>Hungry? Your combo is one message away.</h3>
+<p>Tell Aroma which combo you want and where in Bhaktapur to deliver. They confirm the price and time on WhatsApp.</p>
+<a class="btn" href="https://wa.me/9779717307321?text=Hi%20Aroma%2C%20I%20want%20to%20order" target="_blank" rel="noopener">WhatsApp 9717307321</a>
+<a class="btn ghost" href="https://wa.me/9779717307320?text=Hi%20Aroma%2C%20I%20want%20to%20order" target="_blank" rel="noopener">WhatsApp 9717307320</a>
+</div></div></section>
+
+<section class="faq"><div class="wrap" style="max-width:860px">
+<div class="shead rv"><p class="kick">Good to know</p><h2>Questions, <i>answered.</i></h2></div>
+<details class="rv"><summary>Where does Aroma deliver?</summary><p>Aroma operates only inside Bhaktapur, and delivery inside Bhaktapur is free. The kitchen is in Radhe Radhe, Bhaktapur.</p></details>
+<details class="rv"><summary>What time is Aroma open?</summary><p>Every day from 7 AM to 2 AM, so late-night orders are welcome.</p></details>
+<details class="rv"><summary>How do I order?</summary><p>WhatsApp or call 9717307321 or 9717307320. Tell them the combo you want and your location in Bhaktapur, and they will confirm.</p></details>
+<details class="rv"><summary>Are the combo prices final?</summary><p>The prices on this page come from Aroma's December 2026 posts and can change. Aroma confirms the final price when you order.</p></details>
+<details class="rv"><summary>Is this Aroma's official website?</summary><p>No. This is an independent concept redesign made to show how Aroma could look online. It is not affiliated with Aroma, and the food photos are illustrative.</p></details>
+</div></section>
+
+<section class="final">
+<img class="bg" src="assets/burger.jpg" alt="Crispy chicken burger (illustrative photo)">
+<div class="wrap rv"><h2>Your next meal is<br><i>already on its way.</i></h2>
+<p>Free delivery inside Bhaktapur, open till 2 AM. Pick a combo and message Aroma now.</p>
+<a class="btn" href="https://wa.me/9779717307321?text=Hi%20Aroma%2C%20I%20want%20to%20order" target="_blank" rel="noopener">Order on WhatsApp</a></div>
+</section>
+
+<footer><div class="wrap fgrid">
+<div><a class="logo" href="#top">Aroma<em>.</em><small>Cloud Kitchen · Bhaktapur</small></a>
+<p style="margin-top:14px">Taste That Comes To You.<br>Food, drinks and cakes from Radhe Radhe, Bhaktapur — delivered free inside Bhaktapur, daily 7 AM–2 AM.</p></div>
+<div><h4>Explore</h4><a href="#combos">Combos</a><a href="#menu">Combo menu</a><a href="#story">Our kitchen</a><a href="#gallery">Gallery</a><a href="#order">Order</a></div>
+<div><h4>Contact</h4><a href="tel:+9779717307321">9717307321</a><a href="tel:+9779717307320">9717307320</a><a href="https://www.instagram.com/aroma.bhaktapur/" target="_blank" rel="noopener">Instagram @aroma.bhaktapur</a><a href="https://www.facebook.com/Aroma.np" target="_blank" rel="noopener">Facebook Aroma.np</a></div>
+</div>
+<div class="fdisc">Independent concept redesign — not affiliated with Aroma. Photos are illustrative stock photos.</div>
+</footer>
+
+<figure class="lb" id="lb" aria-hidden="true"><button id="lbclose" aria-label="Close photo">✕</button><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
+
+<script>
+document.documentElement.classList.add('js');
+var MENU=[
+ {c:'combos',n:'Bhok Mari Combo',p:'Rs 1,800',img:'assets/momo2.jpg',alt:'Steamed momo plate (illustrative photo)',d:'1L Coke, 2 plates jhol momo (chicken/buff), paneer butter masala, 2 butter naan, 1 chicken crunchy burger, pastry.'},
+ {c:'combos',n:'Full Combo',p:'Rs 1,550',img:'assets/wings.jpg',alt:'Hot wings plate (illustrative photo)',d:'Chicken pizza, 6 hot wings, 2 plates chicken jhol momo, pastry and 1L Coke.'},
+ {c:'combos',n:'Winter Combo',p:'Rs 1,950',img:'assets/cake.jpg',alt:'Chocolate cake slice (illustrative photo)',d:'Pizza, hot wings, 2 plates jhol momo, chocolate cake and Coke — made for cold Bhaktapur nights.'},
+ {c:'combos',n:'Chicken Combo',p:'Rs 1,299',img:'assets/butterchicken.jpg',alt:'Butter chicken curry with naan (illustrative photo)',d:'Chicken biryani, chicken butter masala and 2 butter naan.'},
+ {c:'combos',n:'Veg Combo',p:'Rs 1,199',img:'assets/paneer.jpg',alt:'Paneer butter masala bowl (illustrative photo)',d:'Veg biryani, paneer butter masala and 2 butter naan.'},
+ {c:'family',n:'Pizza Party',p:'Rs 2,250',img:'assets/pizza.jpg',alt:'Chicken pizza (illustrative photo)',d:'2 pizzas, 12 hot wings, 1.5L Coke and pastry. For family and friends.'},
+ {c:'family',n:'Biryani Bash',p:'Rs 2,250',img:'assets/friedrice.jpg',pos:'28% center',alt:'Biryani rice plate (illustrative photo)',d:'2 biryanis, 12 hot wings, 1.5L Coke and pastry. For family and friends.'},
+ {c:'family',n:'Curry Night',p:'Rs 2,350',img:'assets/paneer2.jpg',alt:'Paneer curry bowl (illustrative photo)',d:'2 curries, 6 naan, 12 hot wings, 1.5L Coke and pastry. For family and friends.'},
+ {c:'solo',n:'Solo Feast — Biryani / Pizza / Curry / Chinese',p:'Rs 999',img:'assets/biryani2.jpg',alt:'Chicken biryani bowl (illustrative photo)',d:'Pick one: biryani, pizza, curry with 2 garlic naan and rice, or veg fried rice with chicken chilly and 1L Coke. Pastry included.'},
+ {c:'solo',n:'Burger Blast',p:'Rs 1,700',img:'assets/burger.jpg',alt:'Chicken burger (illustrative photo)',d:'Crunchy chicken burger, 6 hot wings, chicken pizza, 1L Coke and pastry.'},
+ {c:'solo',n:'Biryani Mix',p:'Rs 2,000',img:'assets/tandoori.jpg',alt:'Tandoori chicken plate (illustrative photo)',d:'Chicken biryani, chicken chilly, chicken pizza, 1L Coke and pastry.'},
+ {c:'solo',n:'Butter Chicken Deal',p:'Rs 2,100',img:'assets/butterchicken2.jpg',alt:'Butter chicken curry bowl (illustrative photo)',d:'Butter chicken, 6 butter naan, tandoori chicken, 1L Coke and pastry.'}
+];
+var grid=document.getElementById('mgrid');
+MENU.forEach(function(m){
+ var el=document.createElement('article');el.className='mitem';el.dataset.c=m.c;
+ el.innerHTML='<div class="ph"><img src="'+m.img+'" alt="'+m.alt+'" loading="lazy"></div><div class="mb"><h3>'+m.n+'</h3><p>'+m.d+'</p><div class="mrow"><span class="mp">'+m.p+'*</span><a class="morder" target="_blank" rel="noopener" href="https://wa.me/9779717307321?text='+encodeURIComponent('Hi Aroma, I want the '+m.n+' ('+m.p+')')+'">Order →</a></div></div>';
+ grid.appendChild(el);
+});
+document.querySelectorAll('.tab').forEach(function(t){
+ t.addEventListener('click',function(){
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+  t.classList.add('on');
+  var f=t.dataset.f;
+  document.querySelectorAll('.mitem').forEach(function(el){
+   el.classList.toggle('hide',f!=='all'&&el.dataset.c!==f);
+  });
+ });
+});
+var lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbcap=document.getElementById('lbcap');
+document.querySelectorAll('.gal button').forEach(function(b){
+ b.addEventListener('click',function(){
+  lbimg.src=b.querySelector('img').src;lbimg.alt=b.dataset.cap;lbcap.textContent=b.dataset.cap;
+  lb.classList.add('open');lb.setAttribute('aria-hidden','false');
+ });
+});
+function closeLb(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');lbimg.src='';}
+document.getElementById('lbclose').addEventListener('click',closeLb);
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb();});
+if('IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:0,rootMargin:'0px 0px -5% 0px'});
+ document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+ setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})},2500);
+}else{
+ document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});
+}
+</script>
+</body></html>
