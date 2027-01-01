@@ -1,286 +1,569 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Poppies Pasta — Now Open in Glen Ellyn, Illinois</title>
-<meta name="description" content="Concept demo: Poppies Pasta, fresh pasta made in house. Second location now open at 552 Crescent Blvd, Glen Ellyn, IL. Original in Villa Park.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,600&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poppies Pasta — Fresh Pasta in Glen Ellyn &amp; Villa Park, Illinois</title>
+<meta name="description" content="Poppies Pasta makes fresh pasta and scratch-made sauces in house. Now open at 552 Crescent Blvd, Glen Ellyn, IL, alongside the original Villa Park home.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,560;0,9..144,640;1,9..144,400;1,9..144,560&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#F4EBDD;--espresso:#24382A;--green:#354B35;--green-d:#1E2F23;--burg:#792D36;--gold:#792D36;--ink:#22301F;--mut:#5C6656;--card:#FCF8EF;--line:#E2D5BE}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Manrope,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
-img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
-.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
-.disc{background:var(--green-d);color:#F4EBDD;text-align:center;font-size:13px;font-weight:600;padding:9px 16px}
-nav{position:sticky;top:0;z-index:50;background:rgba(244,235,221,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.navin{display:flex;align-items:center;gap:28px;padding:14px 0}
-.logo{font-family:'Playfair Display',serif;font-weight:900;font-size:25px;color:var(--green-d);white-space:nowrap}
-.logo em{color:var(--burg);font-style:normal}
-.navlinks{display:flex;gap:26px;margin-left:auto;font-weight:700;font-size:15px}
-.navlinks a:hover{color:var(--burg)}
-.callbtn{background:var(--burg);color:#fff;font-weight:800;padding:11px 22px;border-radius:999px;white-space:nowrap;box-shadow:0 10px 24px rgba(121,45,54,.35)}
-.callbtn:hover{background:#5F222B}
-.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff}
-.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
-.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,38,28,.80),rgba(24,38,28,.38) 55%,rgba(24,38,28,.08)),linear-gradient(180deg,rgba(24,38,28,.30),rgba(24,38,28,.10) 38%,rgba(24,38,28,.88) 88%)}
-.heroin{position:relative;z-index:2;padding-top:130px;padding-bottom:64px;width:100%}
-.eyebrow{letter-spacing:.24em;text-transform:uppercase;font-size:13px;font-weight:800;color:var(--burg)}
-h1{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(48px,8vw,104px);line-height:.98;margin:14px 0 18px;text-shadow:0 4px 30px rgba(0,0,0,.4)}
-h1 i{color:#F4EBDD}
-.hero .eyebrow,.sub{text-shadow:0 2px 14px rgba(0,0,0,.65)}
-.sub{font-size:clamp(17px,2.2vw,21px);max-width:650px;line-height:1.55;font-weight:600}
-.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
-.btn{background:var(--burg);color:#fff;font-weight:800;padding:16px 30px;border-radius:999px;font-size:16px;box-shadow:0 12px 28px rgba(0,0,0,.35);display:inline-block}
-.btn:hover{background:#5F222B}
-.btn.green{background:var(--green-d)}.btn.green:hover{background:var(--green)}
-.btn.ghost{background:transparent;border:2px solid #fff;box-shadow:none}
-.herometa{margin-top:26px;font-weight:800;font-size:15px;background:rgba(24,38,28,.62);display:inline-block;padding:10px 18px;border-radius:999px}
-.pill{position:absolute;z-index:3;top:22px;right:22px;background:rgba(24,38,28,.72);color:#fff;font-size:12px;font-weight:700;padding:7px 13px;border-radius:999px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:-46px auto 0;position:relative;z-index:5}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 18px 40px rgba(30,47,35,.14)}
-.card b{display:block;font-family:'Playfair Display',serif;font-size:21px;color:var(--green-d);margin-bottom:6px}
-.card p{color:var(--mut);font-weight:600;line-height:1.5;font-size:15px}
-section{padding:96px 0}
-.shead{max-width:740px;margin-bottom:44px}
-h2{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(36px,5vw,58px);line-height:1.05;color:var(--green-d);margin:12px 0 14px}
-h2 i{color:var(--burg)}
-.shead p{color:var(--mut);font-size:17px;line-height:1.65;font-weight:600}
-.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.fcard{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 16px 36px rgba(30,47,35,.13);transition:transform .3s}
-.fcard:hover{transform:translateY(-6px)}
-.fcard .ph{position:relative;height:260px;overflow:hidden}
-.fcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.fcard:hover .ph img{transform:scale(1.06)}
-.price{position:absolute;top:16px;right:16px;background:var(--burg);color:#fff;font-weight:800;padding:8px 14px;border-radius:999px;font-size:14px}
-.tag{position:absolute;top:16px;left:16px;background:rgba(24,38,28,.80);color:#fff;font-weight:700;padding:7px 12px;border-radius:999px;font-size:12px}
-.fbody{padding:24px}
-.fbody h3{font-family:'Playfair Display',serif;font-size:25px;color:var(--green-d);margin-bottom:8px}
-.fbody p{color:var(--mut);line-height:1.6;font-weight:600;font-size:15px}
-.menu{background:linear-gradient(180deg,#24382A,#1E2F23);color:#F4EBDD}
-.menu h2{color:#FCF8EF}.menu h2 i{color:#D9A7AD}.menu .shead p{color:#D8DCCB}
-.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
-.tab{border:1.5px solid rgba(244,235,221,.38);background:transparent;color:#F4EBDD;font-family:Manrope;font-weight:800;font-size:15px;padding:11px 22px;border-radius:999px;cursor:pointer}
-.tab.on{background:var(--burg);border-color:var(--burg);color:#fff;box-shadow:0 10px 26px rgba(121,45,54,.40)}
-.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.mitem{background:rgba(244,235,221,.055);border:1px solid rgba(244,235,221,.14);border-radius:20px;overflow:hidden}
-.mitem img{height:170px;width:100%;object-fit:cover}
-.mitem .noimg{height:170px;display:flex;align-items:center;justify-content:center;background:#2C4433;border-bottom:3px solid var(--burg);font-family:'Playfair Display',serif;font-style:italic;font-size:30px;font-weight:700;color:#F4EBDD;text-align:center;padding:20px}
-.mitem .mb{padding:20px}
-.mitem h3{font-family:'Playfair Display',serif;font-size:22px;margin-bottom:6px}
-.mitem p{color:#D8DCCB;font-weight:600;line-height:1.55;font-size:14.5px}
-.mitem .mp{color:#F4EBDD;font-family:'Playfair Display',serif;font-size:19px;font-weight:800;margin-top:10px}
-.note{margin-top:26px;color:#D8DCCB;font-weight:600;font-size:14px;line-height:1.6}
-.story{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
-.story .ph{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 24px 50px rgba(30,47,35,.28)}
-.story .ph img{height:560px;width:100%;object-fit:cover}
-.stamp{position:absolute;bottom:22px;left:22px;background:var(--burg);color:#fff;font-weight:800;padding:12px 18px;border-radius:14px;transform:rotate(-3deg);box-shadow:0 12px 26px rgba(0,0,0,.35)}
-.route{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:28px;box-shadow:0 14px 32px rgba(30,47,35,.12)}
-.route .r{display:flex;align-items:center;gap:16px;font-weight:800;color:var(--green-d);font-size:17px;flex-wrap:wrap}
-.route .arr{color:var(--burg);font-size:26px}
-.route p{color:var(--mut);font-weight:600;margin-top:8px;line-height:1.55}
-.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.gal figure{border-radius:18px;overflow:hidden;cursor:pointer;position:relative;margin:0}
-.gal img{height:240px;width:100%;object-fit:cover;transition:transform .5s}
-.gal figure:hover img{transform:scale(1.06)}
-.gal figcaption{position:absolute;left:12px;bottom:12px;background:rgba(24,38,28,.82);color:#fff;font-size:12.5px;font-weight:700;padding:6px 11px;border-radius:999px}
-.why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.why .card{box-shadow:none}
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.vcard{border-radius:26px;padding:38px;background:var(--card);border:1px solid var(--line)}
-.vcard.dark{background:var(--green-d);color:#fff;border:none}
-.vcard h3{font-family:'Playfair Display',serif;font-size:32px;margin-bottom:12px}
-.vcard p{font-weight:600;line-height:1.65;opacity:.94}
-.vcard .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.vcard .btn{padding:13px 24px;font-size:15px}
-.vcard.dark .btn{background:#fff;color:var(--green-d)}
-.vcard.dark .btn.ghost{background:transparent;color:#fff;border-color:#fff}
-.vcard .btn.ghost{border-color:var(--green-d);color:var(--green-d)}
-.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-bottom:14px}
-.faq summary{font-weight:800;color:var(--green-d);cursor:pointer;font-size:17px}
-.faq p{color:var(--mut);font-weight:600;line-height:1.65;margin-top:10px}
-.final{position:relative;color:#fff;text-align:center;padding:140px 0;overflow:hidden}
-.final img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
-.final::after{content:'';position:absolute;inset:0;background:rgba(24,38,28,.72)}
-.final .wrap{position:relative;z-index:2}
-.final h2{color:#fff;font-size:clamp(42px,6.5vw,76px)}
-.final p{font-weight:600;font-size:18px;max-width:580px;margin:0 auto 30px;line-height:1.6}
-.final .ctas{justify-content:center}
-footer{background:var(--green-d);color:#E4E7D8;padding:64px 0 0}
-.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;padding-bottom:44px}
-footer .logo{color:#FCF8EF;font-size:30px}
-footer p,footer a{font-weight:600;line-height:1.8;color:#CBD2BE}
-footer h4{color:#FCF8EF;margin-bottom:12px;font-size:16px}
-.fbot{border-top:1px solid rgba(244,235,221,.16);padding:20px 0;font-size:13.5px;font-weight:600;color:#AEB79E;text-align:center}
-.lb{position:fixed;inset:0;background:rgba(20,32,24,.94);z-index:99;display:none;align-items:center;justify-content:center;padding:24px}
-.lb.open{display:flex}.lb img{max-height:88vh;max-width:92vw;border-radius:18px}
-.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.fcard,.fcard .ph img,.gal img{transition:none}}
-@media(max-width:900px){.wrap{padding:0 20px}.cards,.feat,.mgrid,.why{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}.story,.visit,.fgrid{grid-template-columns:1fr}.navlinks{display:none}section{padding:64px 0}.story .ph img{height:420px}}
-@media(max-width:560px){.cards,.feat,.mgrid,.why,.gal{grid-template-columns:1fr}.logo{font-size:19px}.callbtn{padding:9px 16px;font-size:14px}.navin{gap:12px}.hero{min-height:84vh}.heroin{padding-top:96px;padding-bottom:84px}.cards{margin-top:-64px}.ctas .btn{flex:1;text-align:center}.herometa{border-radius:18px;line-height:1.5}}
-
-/* PREMIUM 2+1 — Deep Forest #24382A + Cream #F4EBDD foundation, Burgundy #792D36 accent only */
-.disc{letter-spacing:.04em;text-transform:uppercase;font-size:12px}
-.disc::after{content:"";display:block;width:44px;height:2px;background:var(--burg);margin:6px auto 0}
-.hero img.bg{filter:saturate(1.07) contrast(1.05)}
-.hero .eyebrow{color:#F4EBDD;display:flex;align-items:center;gap:14px}
-.hero .eyebrow::after{content:"";width:56px;height:2px;background:var(--burg)}
-h1{letter-spacing:-.015em}
-h2{letter-spacing:-.012em}
-.btn{box-shadow:0 14px 32px rgba(121,45,54,.34)}
-.btn.ghost{box-shadow:none;backdrop-filter:blur(4px)}
-.card{border-top:3px solid var(--green-d)}
-.cards .card:first-child{border-top-color:var(--burg)}
-.fcard,.route,.faq details{box-shadow:0 18px 44px rgba(30,47,35,.12)}
-.fcard img,.gal img,.story .ph img,.mitem img{filter:saturate(1.06) contrast(1.04)}
-.price{background:var(--card);color:var(--burg)}
-.tag{background:rgba(24,38,28,.82)}
-.menu .eyebrow{color:#D9A7AD}
-.mitem{transition:border-color .2s,background .2s}
-.mitem:hover{border-color:rgba(217,167,173,.55);background:rgba(244,235,221,.085)}
-.stamp{background:var(--burg);box-shadow:0 16px 36px rgba(121,45,54,.38)}
-.why .card{border-top:3px solid var(--green-d)}
-.why .card:first-child{border-top-color:var(--burg)}
-.vcard{box-shadow:0 20px 46px rgba(30,47,35,.13)}
-.vcard.dark .btn{background:var(--burg);color:#fff}
-.vcard.dark .btn.ghost{background:transparent;color:#fff;border-color:#fff}
-summary::marker{color:var(--burg)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--burg);outline-offset:3px}
-::selection{background:var(--burg);color:#fff}
-</style><noscript><style>.rv{opacity:1;transform:none}</style></noscript></head><body>
-<div class="disc">Independent concept redesign — not affiliated with Poppies Pasta. Photos are illustrative.</div>
-<nav><div class="wrap navin">
-<a class="logo" href="#">Poppies <em>Pasta</em></a>
-<div class="navlinks"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></div>
-<a class="callbtn" href="https://www.google.com/maps/search/?api=1&amp;query=Poppies+Pasta+552+Crescent+Blvd+Glen+Ellyn+IL" target="_blank" rel="noopener" style="margin-left:auto">Directions</a>
-</div></nav>
-
-<header class="hero">
-<img class="bg" src="assets/hero.jpg" alt="Wide ribbon pasta with meat sauce in a pan, illustrative photo">
-<span class="pill">Illustrative photo</span>
-<div class="wrap heroin">
-<p class="eyebrow">Now open in Glen Ellyn</p>
-<h1>Fresh pasta.<br><i>Two Illinois homes.</i></h1>
-<p class="sub">Pasta and sauces made in house, ready to eat in store or take home and cook. Our second home is now open on Crescent Boulevard in Glen Ellyn.</p>
-<div class="ctas"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Poppies+Pasta+552+Crescent+Blvd+Glen+Ellyn+IL" target="_blank" rel="noopener">Directions to Glen Ellyn</a><a class="btn ghost" href="#menu">See the Menu</a></div>
-<div><span class="herometa">Now open in Glen Ellyn · 552 Crescent Blvd · Grand opening Dec 18, 2026</span></div>
-</div></header>
-
-<div class="wrap cards">
-<div class="card rv"><b>Opened Dec 18, 2026</b><p>Grand opening of our second location in Glen Ellyn.</p></div>
-<div class="card rv"><b>552 Crescent Blvd</b><p>Glen Ellyn, Illinois. Our new home.</p></div>
-<div class="card rv"><b>Made in house</b><p>Fresh pasta and scratch made sauces.</p></div>
-<div class="card rv"><b>332 E St Charles Rd</b><p>Villa Park, IL 60181. Where it started.</p></div>
+:root{
+  --forest:#1F3226; --forest-deep:#152219; --cream:#F3EAD9; --paper:#FAF3E3; --paper-2:#EFE2C8;
+  --burgundy:#7A2E3A; --burgundy-dark:#5F222D; --ink:#24352A; --muted:#55645A;
+  --line:rgba(31,50,38,.18); --line-cream:rgba(243,234,217,.22);
+  --serif:"Fraunces",Georgia,serif; --sans:"Manrope",system-ui,-apple-system,sans-serif;
+  --wrap:1240px; --pad:clamp(20px,4.5vw,56px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.65;font-size:16.5px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--burgundy);color:var(--cream)}
+:focus-visible{outline:3px solid var(--burgundy);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--pad)}
+h1,h2,h3{font-family:var(--serif);font-weight:560;color:var(--forest);line-height:1.04;letter-spacing:-.01em}
+h2{font-size:clamp(2.4rem,5vw,4rem)}
+h2 em,h1 em{font-style:italic;color:var(--burgundy);font-weight:560}
+.lede{font-size:1.13rem;color:var(--muted);max-width:56ch}
+section{padding-block:clamp(56px,7vw,88px)}
+.kicker{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--burgundy);display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.kicker::after{content:"";height:2px;width:56px;background:var(--burgundy)}
+.label{font-family:var(--sans);font-weight:800;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--burgundy);margin-bottom:20px}
+.label-cream{color:var(--cream)}
+.label-cream::after{content:"";display:block;height:2px;width:56px;background:var(--burgundy);margin-top:14px}
+.kicker-cream{color:var(--cream);font-style:italic}
+.kicker-cream::after{background:var(--burgundy)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:.98rem;text-decoration:none;border:1.5px solid var(--forest);transition:background .25s,color .25s,transform .25s;cursor:pointer;background:transparent;color:var(--forest)}
+.btn:hover{transform:translateY(-2px)}
+.btn-solid{background:var(--burgundy);border-color:var(--burgundy);color:var(--cream)}
+.btn-solid:hover{background:var(--burgundy-dark)}
+.btn-ghost:hover{background:var(--forest);color:var(--cream)}
+.btn-cream{border-color:var(--cream);color:var(--cream)}
+.btn-cream:hover{background:var(--cream);color:var(--forest)}
+.arch{border-radius:999px 999px 14px 14px;overflow:hidden}
+.arch img{width:100%;height:100%;object-fit:cover}
+.shape{overflow:hidden}
+.shape img{width:100%;height:100%;object-fit:cover}
+.shape-rect{border-radius:18px}
+.shape-circle{border-radius:50%}
+.shape-soft{border-radius:28px 28px 28px 6px}
+.figcap{font-size:.95rem;color:var(--muted);margin-top:10px;font-style:italic;font-family:var(--serif)}
+.disclaimer{background:var(--forest-deep);color:rgba(243,234,217,.85);text-align:center;font-size:.8rem;padding:9px 20px;letter-spacing:.02em}
+header.nav{position:sticky;top:0;z-index:60;background:rgba(243,234,217,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:36px;height:74px}
+.wordmark{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:var(--serif);font-size:1.45rem;font-weight:640;color:var(--forest);line-height:1}
+.wordmark small{display:block;font-family:var(--sans);font-size:.62rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--burgundy);margin-top:3px}
+nav.links{display:flex;gap:30px;margin-left:auto}
+nav.links a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--ink);position:relative;padding:4px 0}
+nav.links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--burgundy);transition:width .25s}
+nav.links a:hover::after{width:100%}
+.nav-cta{margin-left:6px;padding:11px 22px;font-size:.92rem}
+.burger{display:none;margin-left:auto;background:none;border:1.5px solid var(--forest);border-radius:999px;width:46px;height:46px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger span{display:block;width:18px;height:2px;background:var(--forest)}
+.hero{padding-top:clamp(44px,6vw,84px);padding-bottom:clamp(64px,8vw,110px);position:relative}
+.hero-note{font-family:var(--serif);font-style:italic;font-size:1.08rem;color:var(--burgundy);margin-bottom:18px}
+.hero h1{font-size:clamp(3.1rem,8.2vw,7.2rem);line-height:.98;position:relative;z-index:2}
+.hero h1 em{text-shadow:0 0 22px rgba(243,234,217,.95),0 0 8px rgba(243,234,217,.95),2px 2px 0 rgba(243,234,217,.85),-2px -2px 0 rgba(243,234,217,.7)}
+.hero h1 .indent{display:block;padding-left:clamp(0px,14vw,190px)}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(36px,6vw,88px);margin-top:clamp(8px,2vw,28px);align-items:start}
+.hero-copy{padding-top:clamp(10px,3vw,52px)}
+.hero-copy p{font-size:1.16rem;color:var(--muted);max-width:46ch}
+.hero-copy p strong{color:var(--forest)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-meta{margin-top:44px;border-top:1px solid var(--line);padding-top:20px;display:flex;gap:40px;flex-wrap:wrap}
+.hero-meta div b{display:block;font-family:var(--serif);font-size:1.28rem;font-weight:640;color:var(--forest)}
+.hero-meta div span{font-size:.86rem;color:var(--muted)}
+.hero-photo{margin-top:calc(clamp(24px,5vw,64px) * -1);position:relative;z-index:1}
+.hero-photo .arch{aspect-ratio:4/4.7;box-shadow:0 34px 70px -30px rgba(21,34,25,.5)}
+.hero-photo::before{content:"";position:absolute;inset:-18px auto auto -18px;width:100%;height:100%;border:1.5px solid var(--burgundy);border-radius:999px 999px 14px 14px;z-index:-1;opacity:.55}
+.open-badge{position:absolute;left:-14px;bottom:76px;background:var(--forest);color:var(--cream);padding:16px 22px;border-radius:14px;max-width:250px;box-shadow:0 20px 40px -18px rgba(21,34,25,.55)}
+.open-badge b{font-family:var(--serif);font-size:1.12rem;display:block;line-height:1.25}
+.open-badge span{font-size:.84rem;color:rgba(243,234,217,.82)}
+.shapes{padding-block:clamp(32px,4vw,48px)}
+.shapes-in{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-block:24px}
+.shapes-in .lbl{font-family:var(--serif);font-style:italic;color:var(--burgundy);font-size:1.02rem;display:block;margin-bottom:16px}
+.shapes-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.shapes-in span.sh{font-family:var(--serif);font-size:clamp(1.15rem,2vw,1.55rem);color:var(--forest);line-height:1.2;border-left:1px solid var(--line);padding-left:16px}
+.shapes-in span.sh:first-child{border-left:none;padding-left:0}
+.shapes-in span.sh i{font-style:normal;font-family:var(--sans);font-size:.72rem;font-weight:800;color:var(--burgundy);vertical-align:super;margin-right:6px;letter-spacing:.08em}
+.featured{padding-top:clamp(30px,4vw,56px)}
+.feat-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,44px)}
+.feat-row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center;padding-block:clamp(26px,3.6vw,42px);border-top:1px solid var(--line)}
+.feat-row:last-of-type{border-bottom:1px solid var(--line)}
+.feat-row.flip .feat-media{order:2}
+.feat-media .shape-rect{aspect-ratio:4/3}
+.feat-media .shape-circle{aspect-ratio:1/1;max-width:440px;margin-inline:auto}
+.feat-media.tall .shape-rect{aspect-ratio:4/4.3;max-width:460px}
+.feat-media figcaption{text-align:center}
+.feat-media.tall img{transform:scale(1.24);transform-origin:72% 82%}
+.feat-num{font-family:var(--serif);font-style:italic;color:var(--burgundy);font-size:1.05rem;margin-bottom:12px}
+.feat-text h3{font-size:clamp(2rem,3.6vw,2.9rem);margin-bottom:16px}
+.feat-text p{color:var(--muted);max-width:48ch}
+.feat-price{display:flex;align-items:baseline;gap:16px;margin-top:26px}
+.feat-price b{font-family:var(--serif);font-size:2.3rem;font-weight:640;color:var(--forest)}
+.feat-price span{font-size:.9rem;color:var(--muted)}
+.feat-note{margin-top:26px;font-size:.86rem;color:var(--muted)}
+.menu-sec{background:var(--forest);color:var(--cream);padding-block:clamp(52px,6vw,76px)}
+.menu-sec h2{color:var(--cream)}
+.menu-sec h2 em{color:var(--cream)}
+.menu-sec .lede{color:rgba(243,234,217,.8)}
+.menu-head{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;flex-wrap:wrap;margin-bottom:44px}
+.paper{background:var(--paper);color:var(--ink);border-radius:6px;padding:clamp(28px,4.5vw,58px);box-shadow:0 40px 80px -40px rgba(0,0,0,.55);position:relative}
+.paper::before{content:"";position:absolute;inset:12px;border:1px solid rgba(122,46,58,.35);border-radius:4px;pointer-events:none}
+.paper-title{text-align:center;margin-bottom:8px}
+.paper-title .pt{font-family:var(--serif);font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:640;color:var(--forest)}
+.paper-title p{font-family:var(--serif);font-style:italic;color:var(--burgundy);margin-top:4px}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:28px 0 8px;position:relative;z-index:1}
+.tab{font-family:var(--sans);font-weight:700;font-size:.9rem;padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--forest);cursor:pointer;transition:all .2s}
+.tab:hover{border-color:var(--burgundy);color:var(--burgundy)}
+.tab[aria-selected="true"]{background:var(--burgundy);border-color:var(--burgundy);color:var(--cream)}
+.menu-cat{margin-top:38px}
+.menu-cat>h3{font-style:italic;font-weight:560;font-size:1.55rem;color:var(--burgundy);text-align:center;margin-bottom:24px}
+.menu-cat>h3::before,.menu-cat>h3::after{content:"—";color:var(--line);margin:0 14px;font-style:normal}
+.menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:8px clamp(36px,5vw,72px)}
+.mi{padding:13px 0;border-bottom:1px solid rgba(31,50,38,.08)}
+.mi-top{display:flex;align-items:baseline;gap:10px}
+.mi-top h4{font-family:var(--serif);font-size:1.22rem;font-weight:640;color:var(--forest)}
+.mi-dots{flex:1;border-bottom:2px dotted rgba(31,50,38,.32);transform:translateY(-4px);min-width:24px}
+.mi-price{font-family:var(--serif);font-size:1.18rem;font-weight:640;color:var(--burgundy);white-space:nowrap}
+.mi p{font-size:.92rem;color:var(--muted);margin-top:3px;max-width:52ch}
+.menu-foot{margin-top:40px;text-align:center;font-size:.88rem;color:var(--muted);position:relative;z-index:1}
+.menu-foot a{color:var(--burgundy);font-weight:700}
+.story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,96px);align-items:center}
+.story-photos{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.story-photos .arch{aspect-ratio:3/4.1}
+.story-photos figure:last-child{margin-top:56px}
+.route{margin-top:40px;border-top:1px solid var(--line);padding-top:28px}
+.route-line{display:flex;align-items:center;gap:16px}
+.route-dot{width:13px;height:13px;border-radius:50%;background:var(--cream);border:3px solid var(--forest);flex:none}
+.route-dot.end{background:var(--burgundy);border-color:var(--burgundy)}
+.route-track{flex:1;height:2px;background:repeating-linear-gradient(90deg,var(--forest) 0 7px,transparent 7px 14px);opacity:.5}
+.route-names{display:flex;justify-content:space-between;margin-top:14px;gap:20px}
+.route-names b{font-family:var(--serif);font-size:1.3rem;color:var(--forest);display:block}
+.route-names span{font-size:.88rem;color:var(--muted)}
+.route-names div:last-child{text-align:right}
+.gallery-sec{background:var(--paper-2)}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 22px;margin-top:44px;align-items:start}
+.gal-grid figure{cursor:pointer;background:none;border:none;text-align:center;font:inherit;padding:0}
+.gal-grid .shape{transition:transform .35s}
+.gal-grid figure:hover .shape{transform:translateY(-6px)}
+.gal-grid .g-tall{aspect-ratio:3/3.8}
+.gal-grid .g-sq{aspect-ratio:1/1}
+.gal-grid .g-wide{aspect-ratio:4/3.1}
+.gal-grid figure:nth-child(2),.gal-grid figure:nth-child(7){margin-top:38px}
+.gal-grid figcaption{font-family:var(--serif);font-style:italic;font-size:1.04rem;color:var(--forest);margin-top:12px;text-align:center;line-height:1.35}
+dialog.lightbox{border:none;padding:0;background:transparent;max-width:min(880px,92vw);margin:auto}
+dialog.lightbox::backdrop{background:rgba(21,34,25,.88)}
+dialog.lightbox img{width:100%;max-height:78vh;object-fit:contain;border-radius:14px}
+dialog.lightbox p{color:var(--cream);text-align:center;font-family:var(--serif);font-style:italic;margin-top:14px;font-size:1.05rem}
+.lb-close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:none;background:var(--burgundy);color:var(--cream);font-size:1.2rem;cursor:pointer;z-index:2}
+.why-sec{background:var(--forest);color:var(--cream);padding-block:clamp(52px,6vw,76px)}
+.why-sec h2{color:var(--cream)}
+.why-list{margin-top:40px;border-top:1px solid var(--line-cream)}
+.why-row{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:clamp(20px,4vw,60px);padding:26px 0;border-bottom:1px solid var(--line-cream);align-items:baseline}
+.why-row .n{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--cream)}
+.why-row h3{color:var(--cream);font-size:clamp(1.5rem,2.6vw,2rem)}
+.why-row p{color:rgba(243,234,217,.8);max-width:52ch}
+.loc-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;margin-top:52px;align-items:stretch}
+.loc{border-radius:18px;padding:clamp(32px,4vw,50px);display:flex;flex-direction:column}
+.loc-new{background:var(--forest);color:var(--cream)}
+.loc-new h3{color:var(--cream)}
+.loc-old{border:1.5px solid var(--line);background:var(--paper)}
+.loc .tag{font-family:var(--serif);font-style:italic;color:var(--burgundy);font-size:1.02rem;margin-bottom:12px}
+.loc-new .tag{color:var(--cream)}
+.loc h3{font-size:clamp(1.9rem,3vw,2.5rem);margin-bottom:14px}
+.loc address{font-style:normal;font-size:1.1rem;font-weight:600}
+.loc p{margin-top:10px;opacity:.82;max-width:44ch}
+.loc .loc-ctas{margin-top:auto;padding-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+.faq-sec{padding-top:0}
+.faq-list{margin-top:48px;border-top:1px solid var(--line);max-width:860px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 4px;font-family:var(--serif);font-size:1.32rem;font-weight:560;color:var(--forest)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);font-weight:400;font-size:1.6rem;color:var(--burgundy);flex:none;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 4px 26px;color:var(--muted);max-width:68ch}
+details a{color:var(--burgundy);font-weight:700}
+.final{background:var(--forest);color:var(--cream);text-align:center;border-radius:200px 200px 0 0;margin-inline:clamp(10px,6vw,96px);padding-block:clamp(44px,5vw,64px)}
+.final h2{color:var(--cream);font-size:clamp(2.8rem,6.5vw,5.2rem)}
+.final h2 em{color:var(--cream)}
+.final p{color:rgba(243,234,217,.82);margin:22px auto 0;max-width:52ch}
+.final .hero-ctas{justify-content:center}
+footer{background:var(--forest-deep);color:rgba(243,234,217,.85);padding:64px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;padding-bottom:48px}
+.foot-grid .wordmark{color:var(--cream)}
+.foot-grid .wordmark small{color:var(--cream)}
+.final .label-cream::after{margin-inline:auto}
+.final-rule{width:72px;height:2px;background:var(--burgundy);margin:26px auto 0}
+.final-meta{display:flex;justify-content:center;gap:14px 44px;flex-wrap:wrap;margin-top:34px;padding-top:26px;border-top:1px solid var(--line-cream);font-size:.95rem;color:rgba(243,234,217,.88)}
+.final-meta b{font-family:var(--serif);color:var(--cream);font-size:1.08rem}
+.foot-grid p{font-size:.94rem;margin-top:16px;max-width:36ch;color:rgba(243,234,217,.72)}
+.foot-grid h4{font-family:var(--serif);font-style:italic;font-weight:560;color:var(--cream);font-size:1.12rem;margin-bottom:16px}
+.foot-grid ul{list-style:none;display:grid;gap:10px;font-size:.95rem}
+.foot-grid a{text-decoration:none}
+.foot-grid a:hover{color:var(--cream);text-decoration:underline;text-decoration-color:var(--burgundy);text-underline-offset:4px}
+.foot-bottom{border-top:1px solid var(--line-cream);padding:22px 0;text-align:center;font-size:.82rem;color:rgba(243,234,217,.65)}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}*{transition:none!important}}
+@media print{.js .rv{opacity:1;transform:none}}
+@media(max-width:1020px){
+  .gal-grid{grid-template-columns:1fr 1fr}
+  .gal-grid figure:nth-child(2),.gal-grid figure:nth-child(7){margin-top:0}
+  .gal-grid figure:nth-child(even){margin-top:30px}
+}
+@media(max-width:860px){
+  nav.links{display:none;position:absolute;top:74px;left:0;right:0;background:var(--cream);flex-direction:column;gap:0;padding:10px var(--pad) 22px;border-bottom:1px solid var(--line)}
+  nav.links.open{display:flex}
+  nav.links a{padding:13px 0;border-bottom:1px solid var(--line);font-size:1.05rem}
+  .nav-cta{display:none}
+  .burger{display:flex}
+  .hero-grid,.feat-row,.story-grid,.loc-grid{grid-template-columns:1fr}
+  .hero-photo{margin-top:6px}
+  .hero-photo .arch{aspect-ratio:4/3.6}
+  .feat-row.flip .feat-media{order:0}
+  .feat-media.tall .shape-rect{max-width:none}
+  .shapes-grid{grid-template-columns:1fr 1fr}
+  .shapes-in span.sh{border-left:none;padding-left:0}
+  .shapes-in span.sh:last-child{grid-column:span 2}
+  .menu-cols{grid-template-columns:1fr}
+  .why-row{grid-template-columns:52px 1fr}
+  .why-row p{grid-column:2}
+  .foot-grid{grid-template-columns:1fr}
+  .open-badge{left:12px;bottom:16px}
+}
+@media(max-width:520px){
+  body{font-size:16px}
+  .hero-meta{gap:24px}
+  .gal-grid{gap:16px}
+  .story-photos{gap:14px}
+  .final{border-radius:150px 150px 0 0}
+  .hero-ctas,.loc .loc-ctas{display:grid;grid-template-columns:1fr;width:100%}
+  .hero-ctas .btn,.loc .loc-ctas .btn{width:100%;justify-content:center;text-align:center}
+  .btn{padding:14px 24px}
+  .menu-cat>h3{font-size:1.35rem}
+  .menu-cat>h3::before,.menu-cat>h3::after{display:none}
+}
+</style>
+</head>
+<body>
+<div class="disclaimer">Independent concept redesign — not affiliated with Poppies Pasta. Photos are illustrative stock, not the restaurant&rsquo;s own food.</div>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="wordmark" href="#top" aria-label="Poppies Pasta home">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><g fill="#7A2E3A"><ellipse cx="20" cy="11" rx="7" ry="9"/><ellipse cx="11" cy="20" rx="9" ry="7"/><ellipse cx="29" cy="20" rx="9" ry="7"/><ellipse cx="20" cy="29" rx="7" ry="9" opacity=".75"/></g><circle cx="20" cy="20" r="4.5" fill="#1F3226"/></svg>
+      <span>Poppies Pasta<small>Glen Ellyn · Villa Park</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="links" id="navLinks" aria-label="Main">
+      <a href="#featured">Favorites</a><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-solid nav-cta" href="https://poppiespasta.toast.site/order/poppies-pasta-332-east-saint-charles-road" target="_blank" rel="noopener">Order on Toast (Villa Park)</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <p class="hero-note">Now open on Crescent Boulevard, Glen Ellyn — our second home.</p>
+    <h1>Fresh pasta,<span class="indent">two Illinois <em>homes.</em></span></h1>
+    <div class="hero-grid">
+      <div class="hero-copy rv">
+        <p>Pasta and sauces <strong>made in house</strong> at Poppies Pasta — cooked to go, or taken home fresh to cook your way. The second location opened <strong>December 18, 2026</strong> in Glen Ellyn, joining the original Villa Park shop.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=552+Crescent+Blvd+Glen+Ellyn+IL" target="_blank" rel="noopener">Directions to Glen Ellyn</a>
+          <a class="btn btn-ghost" href="#menu">Read the menu</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>552 Crescent Blvd</b><span>Glen Ellyn, IL — now open</span></div>
+          <div><b>Made in house</b><span>Fresh shapes &amp; scratch sauces</span></div>
+        </div>
+      </div>
+      <figure class="hero-photo rv">
+        <div class="arch"><img src="assets/hero.jpg" alt="Illustrative photo of wide ribbon pasta tossed in a pan" fetchpriority="high"></div>
+        <div class="open-badge"><b>Grand opening December 18, 2026</b><span>552 Crescent Blvd, Glen Ellyn, IL</span></div>
+        <figcaption class="figcap">Illustrative photo — fresh ribbon pasta, the kind made in house.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<div class="shapes" aria-label="Fresh pasta shapes">
+  <div class="wrap shapes-in">
+    <span class="lbl">Fresh shapes, made in house —</span>
+    <div class="shapes-grid">
+    <span class="sh"><i>01</i>Pappardelle</span><span class="sh"><i>02</i>Rigatoni</span><span class="sh"><i>03</i>Gnocchi</span><span class="sh"><i>04</i>Fusilli</span><span class="sh"><i>05</i>Spaghetti alla Chitarra</span>
+    </div>
+  </div>
 </div>
+<section class="featured" id="featured">
+  <div class="wrap">
+    <div class="feat-head rv">
+      <div><p class="kicker">From the counter</p><h2>Pick a pasta.<br>Pick a <em>sauce.</em></h2></div>
+      <p class="lede">Pair a fresh shape with a house-made sauce and have it cooked to go — or take both home and cook it yourself. Three ways to start:</p>
+    </div>
+    <article class="feat-row rv">
+      <figure class="feat-media"><div class="shape shape-rect"><img src="assets/spaghetti3.jpg" alt="Illustrative photo of spaghetti in tomato sauce with cherry tomatoes on a warm wood table" loading="lazy" decoding="async"></div><figcaption class="figcap">Spaghetti in tomato sauce · illustrative</figcaption></figure>
+      <div class="feat-text"><p class="feat-num">No. 1 — Cooked to go</p><h3>Pasta, Cooked To Go</h3>
+      <p>One choice of fresh pasta with any house-made sauce, cooked for you. 8 oz of pasta with 4 oz of sauce — lunch or dinner, sorted.</p>
+      <div class="feat-price"><b>$9.50*</b><span>guide price, owner to confirm</span></div></div>
+    </article>
+    <article class="feat-row flip rv">
+      <figure class="feat-media"><div class="shape shape-circle"><img src="assets/story.jpg" alt="Illustrative photo of three pasta plates on a table" loading="lazy" decoding="async"></div><figcaption class="figcap">Three plates for the table · illustrative</figcaption></figure>
+      <div class="feat-text"><p class="feat-num">No. 2 — Serves two</p><h3>Gnocchi Trio</h3>
+      <p>1 lb of gnocchi tossed with three sauces — vodka sauce, basil pesto and four cheese — finished with Parmigiano Reggiano. Made for sharing.</p>
+      <div class="feat-price"><b>$12.00*</b><span>guide price, owner to confirm</span></div></div>
+    </article>
+    <article class="feat-row rv">
+      <figure class="feat-media tall"><div class="shape shape-rect"><img style="object-position:50% 82%" src="assets/ravioli.jpg" alt="Illustrative photo of square stuffed ravioli on a dark plate" loading="lazy" decoding="async"></div><figcaption class="figcap">Stuffed ravioli · illustrative</figcaption></figure>
+      <div class="feat-text"><p class="feat-num">No. 3 — Stuffed pasta</p><h3>Birria Ravioli</h3>
+      <p>Slow-cooked marinated meat in chile-infused broth, folded with ricotta and parmigiano. 8 pieces, serves one — a house special worth the trip.</p>
+      <div class="feat-price"><b>$6.50*</b><span>guide price, owner to confirm</span></div></div>
+    </article>
+    <p class="feat-note">* Prices from the public Toast ordering menu. Please confirm current prices with the owner for Glen Ellyn.</p>
+  </div>
+</section>
+<!-- MENU -->
+<section class="menu-sec" id="menu">
+  <div class="wrap">
+    <div class="menu-head rv">
+      <div><p class="label label-cream">The menu</p><h2>Fresh, simple, yours.</h2></div>
+      <p class="lede">Fresh pasta shapes, house-made sauces, focaccia sandwiches, stuffed pasta and desserts. Order online through Toast, or take fresh pasta home to cook.</p>
+    </div>
+    <div class="paper">
+      <div class="paper-title"><p class="pt">Poppies Pasta</p><p>fresh pasta · house-made sauces · stuffed pasta</p></div>
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab" role="tab" aria-selected="false" data-filter="all">Everything</button>
+        <button class="tab" role="tab" aria-selected="true" data-filter="pasta">Fresh Pasta</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="sauces">Sauces</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="specialty">Specialty</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="stuffed">Stuffed &amp; Kids</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="desserts">Desserts</button>
+      </div>
 
-<section><div class="wrap">
-<div class="shead rv"><p class="eyebrow" style="color:var(--burg)">On the menu</p><h2>Pick a pasta. <i>Pick a sauce.</i></h2><p>Pair a fresh pasta with a house made sauce, cooked to go, or take fresh pasta and sauce home to cook yourself.</p></div>
-<div class="feat">
-<article class="fcard rv"><div class="ph"><img src="assets/rigatoni.jpg" alt="Rigatoni pasta in tomato sauce, illustrative photo"><span class="price">$9.50*</span><span class="tag">Cooked to go</span></div><div class="fbody"><h3>Pasta, Cooked To Go</h3><p>Pair one choice of fresh pasta with any house made sauce. 8 oz pasta with 4 oz sauce.</p></div></article>
-<article class="fcard rv"><div class="ph"><img src="assets/gnocchi.jpg" alt="Gnocchi with tomato, basil and cheese, illustrative photo"><span class="price">$12.00*</span><span class="tag">Serves 2</span></div><div class="fbody"><h3>Gnocchi Trio</h3><p>1 lb gnocchi tossed with three sauces: vodka sauce, basil pesto and four cheese sauce, topped with Parmigiano Reggiano.</p></div></article>
-<article class="fcard rv"><div class="ph"><img src="assets/ravioli.jpg" alt="Square ravioli on a dark plate, illustrative photo"><span class="price">$6.50*</span><span class="tag">Stuffed pasta</span></div><div class="fbody"><h3>Birria Ravioli</h3><p>Slow cooked marinated meat in chile infused broth, folded with ricotta and parmigiano. 8 pieces, serves 1.</p></div></article>
-</div>
-<p class="note" style="color:var(--mut)">* Prices from the public Toast ordering menu. Please confirm current prices with the owner. Photos illustrative.</p>
-</div></section>
+      <div class="menu-cat" data-cat="pasta"><h3>Fresh Pasta</h3><div class="menu-cols">
+        <div class="mi"><div class="mi-top"><h4>Pappardelle</h4><span class="mi-dots"></span><span class="mi-price">$4.00*</span></div><p>Long, flat, wide ribbon pasta made with egg dough. Ideal for thick, hearty sauces. 8 oz, serves 1.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Rigatoni</h4><span class="mi-dots"></span><span class="mi-price">$4.00*</span></div><p>Tube-shaped pasta with prominent ridges and flat-cut ends. 8 oz, serves 1.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Gnocchi</h4><span class="mi-dots"></span><span class="mi-price">$4.50*</span></div><p>Small, tender dumplings made from cooked potatoes, flour and parmesan. 8 oz, serves 1.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Fusilli</h4><span class="mi-dots"></span><span class="mi-price">$4.50*</span></div><p>Southern Italian corkscrew spiral pasta, made with semolina dough. 8 oz, serves 1.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Spaghetti alla Chitarra</h4><span class="mi-dots"></span><span class="mi-price">$4.00*</span></div><p>Square-shaped pasta named after the chitarra tool, made with egg dough for a richer flavor. 8 oz, serves 1.</p></div>
+      </div></div>
 
-<section class="menu" id="menu"><div class="wrap">
-<div class="shead rv"><p class="eyebrow">The menu</p><h2>Fresh, <i>simple, yours.</i></h2><p>Fresh pasta shapes, house made sauces, focaccia sandwiches, stuffed pasta and desserts. Online ordering is available through Toast.</p></div>
-<div class="tabs" role="tablist">
-<button class="tab on" data-f="all">All</button><button class="tab" data-f="pasta">Fresh Pasta</button><button class="tab" data-f="sauce">Sauces</button><button class="tab" data-f="specialty">Specialty</button><button class="tab" data-f="stuffed">Stuffed &amp; Kids</button><button class="tab" data-f="dessert">Desserts</button>
-</div>
-<div class="mgrid" id="mgrid">
-<article class="mitem" data-c="pasta"><img src="assets/hero.jpg" alt="Wide ribbon pasta with meat sauce, illustrative photo"><div class="mb"><h3>Pappardelle</h3><p>Long, flat and wide ribbon pasta made with egg dough. Ideal for thick and hearty sauces. 8 oz, serves 1.</p><p class="mp">$4.00*</p></div></article>
-<article class="mitem" data-c="pasta"><img src="assets/rigatoni.jpg" alt="Rigatoni in tomato sauce, illustrative photo"><div class="mb"><h3>Rigatoni</h3><p>Tube shaped pasta with prominent ridges and flat cut ends. 8 oz, serves 1.</p><p class="mp">$4.00*</p></div></article>
-<article class="mitem" data-c="pasta"><div class="noimg">Gnocchi</div><div class="mb"><h3>Gnocchi</h3><p>Small, tender dumplings made from cooked potatoes, flour and parmesan. 8 oz, serves 1.</p><p class="mp">$4.50*</p></div></article>
-<article class="mitem" data-c="pasta"><img src="assets/fusilli.jpg" alt="Spiral pasta in tomato sauce, illustrative photo"><div class="mb"><h3>Fusilli</h3><p>Southern Italian pasta with a corkscrew, spiral shape, made with semolina dough. 8 oz, serves 1.</p><p class="mp">$4.50*</p></div></article>
-<article class="mitem" data-c="pasta"><img src="assets/spaghetti.jpg" alt="Spaghetti twirled on a plate, illustrative photo"><div class="mb"><h3>Spaghetti Alla Chitarra</h3><p>Square shaped pasta named after the chitarra tool, made with egg dough for a richer flavour. 8 oz, serves 1.</p><p class="mp">$4.00*</p></div></article>
-<article class="mitem" data-c="sauce"><img src="assets/spaghetti3.jpg" alt="Spaghetti in creamy tomato sauce, illustrative photo"><div class="mb"><h3>Vodka Sauce</h3><p>Creamy, tomato based Italian American sauce made with heavy cream, tomatoes and a splash of vodka. 8 oz, serves 2.</p><p class="mp">$5.75*</p></div></article>
-<article class="mitem" data-c="sauce"><img src="assets/pesto.jpg" alt="Pasta coated in green basil pesto, illustrative photo"><div class="mb"><h3>Basil Pesto</h3><p>Vibrant basil, herb and garlic pesto with a rich, creamy finish that coats pasta beautifully. 8 oz, serves 2.</p><p class="mp">$6.00*</p></div></article>
-<article class="mitem" data-c="sauce"><div class="noimg">Four Cheese</div><div class="mb"><h3>Four Cheese Sauce</h3><p>Made with Gruyere, Fontina, Gorgonzola and Parmigiano Reggiano. 8 oz, serves 2.</p><p class="mp">$6.00*</p></div></article>
-<article class="mitem" data-c="sauce"><img src="assets/sauce.jpg" alt="Jar of red tomato pomodoro sauce with fresh tomatoes, illustrative photo"><div class="mb"><h3>Pomodoro</h3><p>Simple sauce of Italian tomatoes, basil and extra virgin olive oil. 8 oz, serves 2.</p><p class="mp">$5.00*</p></div></article>
-<article class="mitem" data-c="sauce"><div class="noimg">Diavolo</div><div class="mb"><h3>Diavolo</h3><p>Spicy Italian American tomato sauce with crushed red pepper flakes or Calabrian chili peppers. 8 oz, serves 2.</p><p class="mp">$5.00*</p></div></article>
-<article class="mitem" data-c="sauce"><div class="noimg">Roasted Garlic &amp; Miso</div><div class="mb"><h3>Roasted Garlic &amp; Miso</h3><p>Rich and savoury, blending sweet roasted garlic with the salty depth of miso paste. 8 oz, serves 2.</p><p class="mp">$5.25*</p></div></article>
-<article class="mitem" data-c="specialty"><div class="noimg">Gnocchi Milanese</div><div class="mb"><h3>Gnocchi Milanese</h3><p>6 oz breaded chicken with 8 oz gnocchi, tossed in your choice of sauce.</p><p class="mp">$13.00*</p></div></article>
-<article class="mitem" data-c="specialty"><img src="assets/caprese.jpg" alt="Tomato, mozzarella and basil on toasted focaccia style bread, illustrative photo"><div class="mb"><h3>Caprese Sandwich</h3><p>House made rosemary and sea salt focaccia, basil pesto, heirloom tomatoes, mozzarella and balsamic reduction.</p><p class="mp">$6.50*</p></div></article>
-<article class="mitem" data-c="specialty"><img src="assets/soup.jpg" alt="Bowl of rich tomato soup, illustrative photo"><div class="mb"><h3>Lasagna Soup</h3><p>16 hour Bolognese with Italian tomatoes, onion, celery, carrots, basil and cream, with your choice of pasta. Serves 1.</p><p class="mp">$8.50*</p></div></article>
-<article class="mitem" data-c="specialty"><div class="noimg">Garlic Bread</div><div class="mb"><h3>Garlic Bread</h3><p>Confit garlic, fontina cheese, parmigiano and fresh cracked black pepper. 4 slices.</p><p class="mp">$5.00*</p></div></article>
-<article class="mitem" data-c="stuffed"><div class="noimg">Agnolotti</div><div class="mb"><h3>Winter Mushroom Agnolotti</h3><p>Wild winter mushrooms marinated in rosemary and thyme, folded with ricotta and parmigiano. 8 oz, serves 1.</p><p class="mp">$6.50*</p></div></article>
-<article class="mitem" data-c="stuffed"><img src="assets/mac.jpg" alt="Mac and cheese pasta, illustrative photo"><div class="mb"><h3>Kids Mac and Cheese</h3><p>Four cheese sauce tossed with lumache, topped with Fontina, Gruyere, Parmesan and panko. 5 oz, serves 1.</p><p class="mp">$6.00*</p></div></article>
-<article class="mitem" data-c="stuffed"><img src="assets/spaghetti2.jpg" alt="Spaghetti in pomodoro sauce with basil, illustrative photo"><div class="mb"><h3>Kids Bella's Spaghetti</h3><p>Spaghetti tossed in house made pomodoro sauce, topped with Parmigiano. Meatballs optional. 5 oz, serves 1.</p><p class="mp">$6.00*</p></div></article>
-<article class="mitem" data-c="dessert"><img src="assets/dessert.jpg" alt="Custard cups topped with strawberries and berries, illustrative photo"><div class="mb"><h3>Coppa Creme Brulee &amp; Berries</h3><p>Raspberry sauce topped with creamy custard and mixed berries coated in caramel. Serves 1.</p><p class="mp">$6.50*</p></div></article>
-<article class="mitem" data-c="dessert"><div class="noimg">Maritozzi</div><div class="mb"><h3>Maritozzi</h3><p>Soft, brioche style yeast bun sliced and filled with lightly sweetened whipped cream, dusted with powdered sugar.</p><p class="mp">$6.00*</p></div></article>
-</div>
-<p class="note">* Menu items, descriptions and prices from the public Toast ordering menu for Poppies Pasta, owner to confirm for Glen Ellyn. Full menu and online ordering: <a href="https://poppiespasta.toast.site/order/poppies-pasta-332-east-saint-charles-road" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:800;color:#F4EBDD">poppiespasta.toast.site</a>. Photos illustrative, not the restaurant's own food.</p>
-</div></section>
+      <div class="menu-cat" data-cat="sauces"><h3>House-Made Sauces</h3><div class="menu-cols">
+        <div class="mi"><div class="mi-top"><h4>Vodka Sauce</h4><span class="mi-dots"></span><span class="mi-price">$5.75*</span></div><p>Creamy tomato Italian-American sauce with heavy cream, tomatoes and a splash of vodka. 8 oz, serves 2.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Basil Pesto</h4><span class="mi-dots"></span><span class="mi-price">$6.00*</span></div><p>Vibrant basil, herb and garlic pesto with a rich, creamy finish. 8 oz, serves 2.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Four Cheese Sauce</h4><span class="mi-dots"></span><span class="mi-price">$6.00*</span></div><p>Made with Gruyère, Fontina, Gorgonzola and Parmigiano Reggiano. 8 oz, serves 2.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Pomodoro</h4><span class="mi-dots"></span><span class="mi-price">$5.00*</span></div><p>Simple sauce of Italian tomatoes, basil and extra virgin olive oil. 8 oz, serves 2.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Diavolo</h4><span class="mi-dots"></span><span class="mi-price">$5.00*</span></div><p>Spicy Italian-American tomato sauce with crushed red pepper flakes or Calabrian chiles. 8 oz, serves 2.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Roasted Garlic &amp; Miso</h4><span class="mi-dots"></span><span class="mi-price">$5.25*</span></div><p>Rich and savory — sweet roasted garlic with the salty depth of miso. 8 oz, serves 2.</p></div>
+      </div></div>
 
-<section id="story"><div class="wrap story">
-<div class="ph rv"><img src="assets/story.jpg" alt="Bowls of fresh pasta on a table, illustrative photo"><span class="stamp">Opened Dec 18, 2026</span></div>
-<div class="rv"><p class="eyebrow" style="color:var(--burg)">Our story</p>
-<h2>From Villa Park <i>to Glen Ellyn.</i></h2>
-<p style="color:var(--mut);font-weight:600;line-height:1.7;font-size:17px">Poppies Pasta makes its pasta and sauces in house at Villa Park. On December 18, 2026, the second location opened at 552 Crescent Blvd in Glen Ellyn, bringing fresh pasta shapes, scratch made sauces and focaccia sandwiches to a new neighbourhood. Eat in store, take it cooked to go, or take fresh pasta home and cook it your way.</p>
-<div class="route"><div class="r"><span>Villa Park</span><span class="arr">→</span><span>Glen Ellyn</span></div><p>332 E St Charles Rd, Villa Park, IL 60181 → 552 Crescent Blvd, Glen Ellyn, IL. Two homes, one fresh pasta idea.</p></div>
-</div></div></section>
+      <div class="menu-cat" data-cat="specialty"><h3>Specialty</h3><div class="menu-cols">
+        <div class="mi"><div class="mi-top"><h4>Pasta, Cooked To Go</h4><span class="mi-dots"></span><span class="mi-price">$9.50*</span></div><p>One fresh pasta with any house-made sauce. 8 oz pasta, 4 oz sauce.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Gnocchi Trio</h4><span class="mi-dots"></span><span class="mi-price">$12.00*</span></div><p>1 lb gnocchi with vodka sauce, basil pesto and four cheese, topped with Parmigiano Reggiano. Serves 2.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Gnocchi Milanese</h4><span class="mi-dots"></span><span class="mi-price">$13.00*</span></div><p>6 oz breaded chicken with 8 oz gnocchi, tossed in your choice of sauce.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Caprese Sandwich</h4><span class="mi-dots"></span><span class="mi-price">$6.50*</span></div><p>House-made rosemary and sea salt focaccia, basil pesto, heirloom tomatoes, mozzarella, balsamic reduction.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Lasagna Soup</h4><span class="mi-dots"></span><span class="mi-price">$8.50*</span></div><p>16-hour Bolognese with Italian tomatoes, onion, celery, carrots, basil and cream, with your choice of pasta. Serves 1.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Garlic Bread</h4><span class="mi-dots"></span><span class="mi-price">$5.00*</span></div><p>Confit garlic, fontina, parmigiano and fresh-cracked black pepper. 4 slices.</p></div>
+      </div></div>
 
-<section id="gallery" style="padding-top:0"><div class="wrap">
-<div class="shead rv"><p class="eyebrow" style="color:var(--burg)">Gallery</p><h2>Too good <i>to scroll past.</i></h2><p>Illustrative photos of the kind of dishes on the menu. Real photos from the shop would go here on the full website.</p></div>
-<div class="gal">
-<figure><img src="assets/spaghetti3.jpg" alt="Spaghetti in creamy tomato vodka sauce"><figcaption>Vodka sauce · illustrative</figcaption></figure>
-<figure><img src="assets/spaghetti2.jpg" alt="Spaghetti in pomodoro sauce with basil"><figcaption>Pomodoro spaghetti · illustrative</figcaption></figure>
-<figure><img src="assets/ravioli.jpg" alt="Stuffed ravioli"><figcaption>Stuffed pasta · illustrative</figcaption></figure>
-<figure><img src="assets/gnocchi.jpg" alt="Gnocchi with tomato and basil"><figcaption>Gnocchi · illustrative</figcaption></figure>
-<figure><img src="assets/pesto.jpg" alt="Pasta in basil pesto"><figcaption>Basil pesto · illustrative</figcaption></figure>
-<figure><img src="assets/caprese.jpg" alt="Caprese tomato and mozzarella on bread"><figcaption>Caprese focaccia · illustrative</figcaption></figure>
-<figure><img src="assets/fork.jpg" alt="Spaghetti twirled on a fork"><figcaption>Fresh spaghetti · illustrative</figcaption></figure>
-<figure><img src="assets/dessert.jpg" alt="Custard dessert with berries"><figcaption>Dessert · illustrative</figcaption></figure>
-</div></div></section>
+      <div class="menu-cat" data-cat="stuffed"><h3>Stuffed Pasta &amp; Kids</h3><div class="menu-cols">
+        <div class="mi"><div class="mi-top"><h4>Birria Ravioli</h4><span class="mi-dots"></span><span class="mi-price">$6.50*</span></div><p>Slow-cooked marinated meat in chile-infused broth, folded with ricotta and parmigiano. 8 pieces, serves 1.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Winter Mushroom Agnolotti</h4><span class="mi-dots"></span><span class="mi-price">$6.50*</span></div><p>Wild winter mushrooms marinated in rosemary and thyme, folded with ricotta and parmigiano. 8 oz, serves 1.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Kids Mac and Cheese</h4><span class="mi-dots"></span><span class="mi-price">$6.00*</span></div><p>Four cheese sauce with lumache, topped with Fontina, Gruyère, Parmesan and panko. 5 oz, serves 1.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Kids Bella&rsquo;s Spaghetti</h4><span class="mi-dots"></span><span class="mi-price">$6.00*</span></div><p>Spaghetti in house-made pomodoro, topped with Parmigiano. Meatballs optional. 5 oz, serves 1.</p></div>
+      </div></div>
 
-<section style="padding-top:0"><div class="wrap">
-<div class="shead rv"><p class="eyebrow" style="color:var(--burg)">Why Poppies Pasta</p><h2>Made fresh. <i>Made here.</i></h2></div>
-<div class="why">
-<div class="card rv"><b>Made in house</b><p>Pasta and sauces made in house, from fresh shapes to stuffed pasta.</p></div>
-<div class="card rv"><b>Your way</b><p>Pick your pasta, pick your sauce. Cooked to go, or fresh to cook at home.</p></div>
-<div class="card rv"><b>Two locations</b><p>Villa Park and now Glen Ellyn, closer to more pasta lovers.</p></div>
-<div class="card rv"><b>More than pasta</b><p>Focaccia sandwiches, garlic bread, kids dishes and desserts too.</p></div>
-</div></div></section>
+      <div class="menu-cat" data-cat="desserts"><h3>Desserts</h3><div class="menu-cols">
+        <div class="mi"><div class="mi-top"><h4>Coppa Crème Brûlée &amp; Berries</h4><span class="mi-dots"></span><span class="mi-price">$6.50*</span></div><p>Raspberry sauce topped with creamy custard and mixed berries coated in caramel. Serves 1.</p></div>
+        <div class="mi"><div class="mi-top"><h4>Maritozzi</h4><span class="mi-dots"></span><span class="mi-price">$6.00*</span></div><p>Soft brioche-style bun filled with lightly sweetened whipped cream, dusted with powdered sugar.</p></div>
+      </div></div>
 
-<section id="visit" style="padding-top:0"><div class="wrap">
-<div class="shead rv"><p class="eyebrow" style="color:var(--burg)">Visit us</p><h2>Two homes. <i>Pick yours.</i></h2></div>
-<div class="visit">
-<div class="vcard dark rv"><h3>Glen Ellyn — New</h3><p>552 Crescent Blvd, Glen Ellyn, IL<br>Grand opening December 18, 2026.<br>For today's hours, please check Instagram @poppies.pasta.</p>
-<div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Poppies+Pasta+552+Crescent+Blvd+Glen+Ellyn+IL" target="_blank" rel="noopener">Get Directions</a><a class="btn ghost" href="https://www.instagram.com/poppies.pasta" target="_blank" rel="noopener">Instagram</a></div></div>
-<div class="vcard rv"><h3>Villa Park — First Home</h3><p>332 E St Charles Rd, Villa Park, IL 60181<br>Online ordering is available through Toast.<br>For today's hours, please check Instagram.</p>
-<div class="acts"><a class="btn green" href="https://poppiespasta.toast.site/order/poppies-pasta-332-east-saint-charles-road" target="_blank" rel="noopener">Order Online</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Poppies+Pasta+332+E+St+Charles+Rd+Villa+Park+IL+60181" target="_blank" rel="noopener">Get Directions</a></div></div>
-</div></div></section>
+      <p class="menu-foot">* Menu items, descriptions and prices from the public Toast ordering menu for Poppies Pasta — owner to confirm for Glen Ellyn.<br>
+      Full menu &amp; online ordering: <a href="https://poppiespasta.toast.site/order/poppies-pasta-332-east-saint-charles-road" target="_blank" rel="noopener">Order on Toast (Villa Park)</a></p>
+    </div>
+  </div>
+</section>
 
-<section class="faq" style="padding-top:0"><div class="wrap" style="max-width:820px">
-<div class="shead rv"><p class="eyebrow" style="color:var(--burg)">Good to know</p><h2>Questions, <i>answered.</i></h2></div>
-<details><summary>Where is the new location?</summary><p>552 Crescent Blvd, Glen Ellyn, IL. It opened on December 18, 2026. Our first home is at 332 E St Charles Rd, Villa Park, IL 60181.</p></details>
-<details><summary>What do you serve?</summary><p>Fresh pasta shapes like pappardelle, rigatoni, gnocchi and fusilli, house made sauces, stuffed pasta, focaccia sandwiches, garlic bread, kids dishes and desserts.</p></details>
-<details><summary>Can I order online or take pasta home?</summary><p>Yes. Online ordering is available through Toast, and fresh pasta with sauce can be taken home to cook, or ordered cooked to go.</p></details>
-<details><summary>What are the prices?</summary><p>Prices marked * come from the public Toast ordering menu and are to be confirmed by the owner for Glen Ellyn. Please check Toast or Instagram for the current menu.</p></details>
-<details><summary>What are your hours?</summary><p>Please check Instagram @poppies.pasta for today's hours at each location.</p></details>
-</div></section>
+<!-- STORY -->
+<section id="story">
+  <div class="wrap story-grid">
+    <div class="rv">
+      <p class="kicker">Our story</p>
+      <h2>From Villa Park<br>to <em>Glen Ellyn.</em></h2>
+      <p class="lede" style="margin-top:24px">Poppies Pasta makes its pasta and sauces in house at Villa Park. On December 18, 2026, the second location opened at 552 Crescent Blvd in Glen Ellyn — bringing fresh shapes, scratch-made sauces and focaccia sandwiches to a new neighborhood.</p>
+      <p style="margin-top:18px;color:var(--muted);max-width:54ch">Take it cooked to go, or take fresh pasta and sauce home and cook it your way. Same kitchen idea, now in two Illinois homes.</p>
+      <div class="route" aria-label="Route from Villa Park to Glen Ellyn">
+        <div class="route-line"><span class="route-dot"></span><span class="route-track"></span><span class="route-dot end"></span></div>
+        <div class="route-names">
+          <div><b>Villa Park</b><span>332 E St Charles Rd, IL 60181</span></div>
+          <div><b>Glen Ellyn</b><span>552 Crescent Blvd, IL — opened December 18, 2026</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="story-photos rv">
+      <figure><div class="arch"><img src="assets/fork.jpg" alt="Illustrative photo of spaghetti twirled on a fork against a dark background" loading="lazy" decoding="async"></div><figcaption class="figcap">Spaghetti twirl · illustrative</figcaption></figure>
+      <figure><div class="arch"><img src="assets/spaghetti.jpg" alt="Illustrative photo of cooked spaghetti topped with grated cheese and crisp pancetta-style pieces" loading="lazy" decoding="async"></div><figcaption class="figcap">Spaghetti with cheese · illustrative</figcaption></figure>
+    </div>
+  </div>
+</section>
 
-<section class="final"><img class="bg" src="assets/fork.jpg" alt="">
-<div class="wrap"><p class="eyebrow">Now open in Glen Ellyn</p><h2>Come hungry.<br><i style="color:#F4EBDD">Leave happy.</i></h2>
-<p>Fresh pasta, scratch made sauces, two Illinois homes. See you on Crescent Boulevard.</p>
-<div class="ctas"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Poppies+Pasta+552+Crescent+Blvd+Glen+Ellyn+IL" target="_blank" rel="noopener">Directions to Glen Ellyn</a><a class="btn ghost" href="https://www.instagram.com/poppies.pasta" target="_blank" rel="noopener">Instagram @poppies.pasta</a></div></div></section>
+<!-- GALLERY -->
+<section class="gallery-sec" id="gallery">
+  <div class="wrap">
+    <div class="rv"><p class="label">Gallery</p><h2>Too good to<br>scroll past.</h2>
+    <p class="lede" style="margin-top:20px">Illustrative photos of the kind of dishes on the menu. On the full website, real photos from the shop would live here. Tap any photo to see it larger.</p></div>
+    <div class="gal-grid" id="galGrid">
+      <figure data-cap="Fusilli in tomato sauce · illustrative"><div class="shape shape-rect g-tall"><img src="assets/fusilli.jpg" alt="Illustrative photo of fusilli pasta in tomato sauce" loading="lazy" decoding="async"></div><figcaption>Fusilli in tomato sauce · illustrative</figcaption></figure>
+      <figure data-cap="Bowtie pasta in basil pesto with tomatoes · illustrative"><div class="shape shape-circle g-sq"><img src="assets/pesto.jpg" alt="Illustrative photo of bowtie pasta in basil pesto with cherry tomatoes" loading="lazy" decoding="async"></div><figcaption>Bowtie pasta in pesto · illustrative</figcaption></figure>
+      <figure data-cap="Jar of tomato sauce · illustrative"><div class="shape shape-soft g-wide"><img src="assets/sauce.jpg" alt="Illustrative photo of a jar of tomato sauce with fresh tomatoes" loading="lazy" decoding="async"></div><figcaption>Tomato sauce, jarred · illustrative</figcaption></figure>
+      <figure data-cap="Penne-style tube pasta in tomato sauce · illustrative"><div class="shape shape-rect g-sq"><img src="assets/rigatoni.jpg" alt="Illustrative photo of penne-style tube pasta in tomato sauce" loading="lazy" decoding="async"></div><figcaption>Tube pasta in tomato sauce · illustrative</figcaption></figure>
+      <figure data-cap="Tomato soup · illustrative"><div class="shape shape-circle g-sq"><img src="assets/soup.jpg" alt="Illustrative photo of a bowl of tomato soup" loading="lazy" decoding="async"></div><figcaption>Tomato soup · illustrative</figcaption></figure>
+      <figure data-cap="Mac and cheese · illustrative"><div class="shape shape-soft g-wide"><img src="assets/mac.jpg" alt="Illustrative photo of elbow macaroni and cheese" loading="lazy" decoding="async"></div><figcaption>Mac and cheese · illustrative</figcaption></figure>
+      <figure data-cap="Berry custard cups · illustrative"><div class="shape shape-rect g-tall"><img src="assets/dessert.jpg" alt="Illustrative photo of berry custard cups" loading="lazy" decoding="async"></div><figcaption>Berry custard cups · illustrative</figcaption></figure>
+      <figure data-cap="Tomato and basil toast · illustrative"><div class="shape shape-rect g-wide"><img src="assets/caprese.jpg" alt="Illustrative photo of tomato and basil toast on a board" loading="lazy" decoding="async"></div><figcaption>Tomato &amp; basil toast · illustrative</figcaption></figure>
+    </div>
+  </div>
+</section>
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <button class="lb-close" id="lbClose" aria-label="Close photo">✕</button>
+  <img id="lbImg" src="" alt="">
+  <p id="lbCap"></p>
+</dialog>
 
-<footer><div class="wrap">
-<div class="fgrid">
-<div><p class="logo">Poppies <em style="color:var(--gold);font-style:normal">Pasta</em></p><p>Fresh pasta and scratch made sauces.<br>Villa Park &amp; Glen Ellyn, Illinois.</p></div>
-<div><h4>Visit</h4><p>552 Crescent Blvd, Glen Ellyn, IL<br>332 E St Charles Rd, Villa Park, IL 60181</p></div>
-<div><h4>Follow &amp; Order</h4><p><a href="https://www.instagram.com/poppies.pasta" target="_blank" rel="noopener">Instagram @poppies.pasta</a><br><a href="https://poppiespasta.toast.site/order/poppies-pasta-332-east-saint-charles-road" target="_blank" rel="noopener">Order online on Toast</a><br><a href="#menu">Menu</a><br><a href="#visit">Locations</a></p></div>
-</div>
-<div class="fbot">Independent concept redesign — not affiliated with Poppies Pasta. Photos illustrative, prices marked * to be confirmed by owner.</div>
-</div></footer>
+<!-- WHY -->
+<section class="why-sec">
+  <div class="wrap">
+    <div class="rv"><p class="label label-cream">Why Poppies Pasta</p><h2>Made fresh. Made here.</h2></div>
+    <div class="why-list">
+      <div class="why-row rv"><span class="n">01</span><h3>Made in house</h3><p>Pasta and sauces made in house, from fresh shapes to stuffed pasta like birria ravioli and mushroom agnolotti.</p></div>
+      <div class="why-row rv"><span class="n">02</span><h3>Your way</h3><p>Pick your pasta, pick your sauce. Have it cooked to go, or take it fresh and cook it at home.</p></div>
+      <div class="why-row rv"><span class="n">03</span><h3>Two locations</h3><p>The original Villa Park home, and now Glen Ellyn on Crescent Boulevard — closer to more pasta lovers.</p></div>
+      <div class="why-row rv"><span class="n">04</span><h3>More than pasta</h3><p>Focaccia sandwiches, garlic bread, lasagna soup, kids dishes and desserts, with online ordering through Toast.</p></div>
+    </div>
+  </div>
+</section>
 
-<div class="lb" id="lb"><img id="lbimg" alt="Gallery photo"></div>
+<!-- LOCATIONS -->
+<section id="visit">
+  <div class="wrap">
+    <div class="rv"><p class="label">Visit us</p><h2>Two homes. Pick yours.</h2></div>
+    <div class="loc-grid">
+      <article class="loc loc-new rv">
+        <p class="tag">The new home — opened December 18, 2026</p>
+        <h3>Glen Ellyn</h3>
+        <address>552 Crescent Blvd, Glen Ellyn, IL</address>
+        <p>Grand opening December 18, 2026. For today&rsquo;s hours, please check Instagram <strong>@poppies.pasta</strong>.</p>
+        <div class="loc-ctas">
+          <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=552+Crescent+Blvd+Glen+Ellyn+IL" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn-cream" href="https://www.instagram.com/poppies.pasta/" target="_blank" rel="noopener">Instagram @poppies.pasta</a>
+        </div>
+      </article>
+      <article class="loc loc-old rv">
+        <p class="tag">The first home</p>
+        <h3>Villa Park</h3>
+        <address>332 E St Charles Rd, Villa Park, IL 60181</address>
+        <p>Where it started. Online ordering is available through Toast. For today&rsquo;s hours, please check Instagram.</p>
+        <div class="loc-ctas">
+          <a class="btn btn-solid" href="https://poppiespasta.toast.site/order/poppies-pasta-332-east-saint-charles-road" target="_blank" rel="noopener">Order on Toast (Villa Park)</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=332+E+St+Charles+Rd+Villa+Park+IL+60181" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-sec">
+  <div class="wrap">
+    <div class="rv"><h2>Questions, answered.</h2></div>
+    <div class="faq-list rv">
+      <details><summary>Where is the new location?</summary><p>552 Crescent Blvd, Glen Ellyn, IL. It opened on December 18, 2026. The first home is at 332 E St Charles Rd, Villa Park, IL 60181.</p></details>
+      <details><summary>What do you serve?</summary><p>Fresh pasta shapes like pappardelle, rigatoni, gnocchi and fusilli, house-made sauces, stuffed pasta, focaccia sandwiches, garlic bread, kids dishes and desserts.</p></details>
+      <details><summary>Can I order online or take pasta home?</summary><p>Yes. Online ordering is available through <a href="https://poppiespasta.toast.site/order/poppies-pasta-332-east-saint-charles-road" target="_blank" rel="noopener">Toast (Villa Park ordering)</a>, and fresh pasta with sauce can be taken home to cook, or ordered cooked to go.</p></details>
+      <details><summary>What are the prices?</summary><p>Prices marked * come from the public Toast ordering menu and are to be confirmed by the owner for Glen Ellyn. Please check Toast or Instagram for the current menu.</p></details>
+      <details><summary>What are your hours?</summary><p>Please check Instagram <a href="https://www.instagram.com/poppies.pasta/" target="_blank" rel="noopener">@poppies.pasta</a> for today&rsquo;s hours at each location.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap rv">
+    <p class="label label-cream">Now open in Glen Ellyn</p>
+    <h2>Come hungry.<br>Leave <em>happy.</em></h2>
+    <p>Fresh pasta, scratch-made sauces, two Illinois homes. See you on Crescent Boulevard.</p>
+    <div class="final-rule" aria-hidden="true"></div>
+    <div class="hero-ctas">
+      <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=552+Crescent+Blvd+Glen+Ellyn+IL" target="_blank" rel="noopener">Directions to Glen Ellyn</a>
+      <a class="btn btn-cream" href="https://www.instagram.com/poppies.pasta/" target="_blank" rel="noopener">Instagram @poppies.pasta</a>
+    </div>
+    <div class="final-meta">
+      <span><b>Glen Ellyn</b> · 552 Crescent Blvd</span>
+      <span><b>Villa Park</b> · 332 E St Charles Rd</span>
+      <span>Hours on Instagram <b>@poppies.pasta</b></span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="wordmark" href="#top"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="#7A2E3A"><ellipse cx="20" cy="11" rx="7" ry="9"/><ellipse cx="11" cy="20" rx="9" ry="7"/><ellipse cx="29" cy="20" rx="9" ry="7"/><ellipse cx="20" cy="29" rx="7" ry="9" opacity=".75"/></g><circle cx="20" cy="20" r="4.5" fill="#F3EAD9"/></svg><span>Poppies Pasta<small>Glen Ellyn · Villa Park</small></span></a>
+        <p>Fresh pasta and scratch-made sauces, made in house in Villa Park and Glen Ellyn, Illinois.</p>
+      </div>
+      <div><h4>Visit</h4><ul>
+        <li>552 Crescent Blvd, Glen Ellyn, IL</li>
+        <li>332 E St Charles Rd, Villa Park, IL 60181</li>
+        <li>Hours: check Instagram @poppies.pasta</li>
+      </ul></div>
+      <div><h4>Follow &amp; order</h4><ul>
+        <li><a href="https://www.instagram.com/poppies.pasta/" target="_blank" rel="noopener">Instagram @poppies.pasta</a></li>
+        <li><a href="https://poppiespasta.toast.site/order/poppies-pasta-332-east-saint-charles-road" target="_blank" rel="noopener">Order on Toast (Villa Park)</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#visit">Locations</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom">Independent concept redesign — not affiliated with Poppies Pasta. Photos are illustrative stock; prices marked * to be confirmed by the owner.</div>
+  </div>
+</footer>
+
 <script>
-document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');const f=t.dataset.f;document.querySelectorAll('.mitem').forEach(m=>m.style.display=(f==='all'||m.dataset.c===f)?'':'none')});
-const lb=document.getElementById('lb'),li=document.getElementById('lbimg');
-document.querySelectorAll('.gal figure').forEach(f=>f.onclick=()=>{li.src=f.querySelector('img').src;lb.classList.add('open')});
-lb.onclick=()=>lb.classList.remove('open');
-document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.01,rootMargin:'0px 0px 120px 0px'});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-const revealCheck=()=>document.querySelectorAll('.rv:not(.in)').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*1.25)el.classList.add('in')});
-addEventListener('scroll',revealCheck,{passive:true});setInterval(revealCheck,700);revealCheck();
-</script></body></html>
+document.documentElement.classList.add('js');
+// mobile nav
+var burger=document.getElementById('burger'),links=document.getElementById('navLinks');
+burger.addEventListener('click',function(){var open=links.classList.toggle('open');burger.setAttribute('aria-expanded',open);});
+links.addEventListener('click',function(e){if(e.target.tagName==='A'){links.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
+// menu filter tabs
+var tabs=document.querySelectorAll('.tab'),cats=document.querySelectorAll('.menu-cat');
+tabs.forEach(function(tab){tab.addEventListener('click',function(){
+  tabs.forEach(function(t){t.setAttribute('aria-selected','false')});
+  tab.setAttribute('aria-selected','true');
+  var f=tab.dataset.filter;
+  cats.forEach(function(c){c.style.display=(f==='all'||c.dataset.cat===f)?'':'none';});
+});});
+// default view: Fresh Pasta tab
+cats.forEach(function(c){c.style.display=(c.dataset.cat==='pasta')?'':'none';});
+// gallery lightbox
+var dlg=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
+document.querySelectorAll('#galGrid figure').forEach(function(fig){
+  fig.setAttribute('tabindex','0');fig.setAttribute('role','button');fig.setAttribute('aria-label','Enlarge photo: '+fig.dataset.cap);
+  function open(){var img=fig.querySelector('img');lbImg.src=img.src;lbImg.alt=img.alt;lbCap.textContent=fig.dataset.cap;dlg.showModal();}
+  fig.addEventListener('click',open);
+  fig.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+});
+document.getElementById('lbClose').addEventListener('click',function(){dlg.close();});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+// reveal on scroll, with fallback so nothing stays hidden
+var rvs=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.01,rootMargin:'0px 0px 240px 0px'});
+  rvs.forEach(function(el){io.observe(el);});
+  setTimeout(function(){rvs.forEach(function(el){el.classList.add('in');});},2500);
+}else{rvs.forEach(function(el){el.classList.add('in');});}
+</script>
+</body>
+</html>

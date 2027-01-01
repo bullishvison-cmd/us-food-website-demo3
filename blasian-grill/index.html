@@ -1,494 +1,477 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Blasian Grill Hibachi — Now Open in Obetz, Ohio</title>
-<meta name="description" content="Concept demo. Blasian Grill second location now open at 4418 Groveport Rd, Unit D, Obetz, OH. Hibachi, wings, family packs and catering. Columbus and Obetz.">
+<meta name="description" content="Blasian Grill Hibachi has opened a second home in Obetz, Ohio. Hibachi plates, wings, family packs and catering pans.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500;1,9..144,700&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
- --cream:#F6F1E7; --cream2:#EFE7D8; --paper:#FCFAF4;
- --espresso:#1B1815; --espresso2:#12100E; --muted:#5E574E;
- --terra:#C93A22; --terra-dark:#A52E1B; --green:#1B1815; --green-deep:#141210;
- --gold:#C93A22; --border:#E3D9C6;
- --serif:"Playfair Display",Georgia,serif; --sans:Manrope,system-ui,sans-serif;
- --wrap:1240px; --shadow:0 24px 60px rgba(27,24,21,.20); --shadow-sm:0 10px 30px rgba(27,24,21,.12);
-}
-*{box-sizing:border-box;margin:0}
+:root{--ink:#14110E;--ivory:#F4EDE1;--ember:#D9481F;--ember-btn:#B33512;--ink-70:rgba(20,17,14,.72);--ivory-70:rgba(244,237,225,.74);--line-dark:rgba(20,17,14,.16);--line-light:rgba(244,237,225,.18);--serif:"Fraunces",Georgia,serif;--sans:"Archivo",Helvetica,Arial,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-html,body{overflow-x:clip}
-body{background:var(--cream);color:var(--espresso);font-family:var(--sans);font-size:1.0625rem;line-height:1.65}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:40px}
-.concept{background:var(--espresso2);color:#F6F1E7;text-align:center;font-size:.9rem;font-weight:700;padding:.55rem 1rem}
-header{position:sticky;top:0;z-index:50;background:rgba(246,241,231,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding-block:1rem}
-.wordmark{font-family:var(--serif);font-weight:800;font-size:1.45rem;line-height:1.1;text-decoration:none}
-.wordmark em{color:var(--terra-dark);font-style:italic}
-.links{display:flex;gap:2rem;font-weight:700;font-size:.95rem}
-.links a{text-decoration:none}.links a:hover{color:var(--terra-dark)}
-.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:999px;padding:.95rem 1.9rem;font-weight:800;font-size:1rem;text-decoration:none;border:2px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer}
-.btn:hover{transform:translateY(-2px)}
-.btn-terra{background:var(--terra);color:#FFF6E8;box-shadow:0 14px 34px rgba(201,58,34,.38)}
-.btn-terra:hover{background:var(--terra-dark)}
-.btn-outline{border-color:rgba(255,255,255,.9);color:#fff;background:rgba(0,0,0,.15)}
-.btn-outline:hover{background:rgba(255,255,255,.16)}
-.btn-green{background:var(--green);color:var(--cream);box-shadow:0 14px 34px rgba(27,24,21,.35)}
-.btn-call{padding:.8rem 1.6rem;white-space:nowrap}
-/* HERO — Fanniak full-bleed food hero */
-.hero{position:relative;min-height:86vh;display:flex;align-items:center;color:#fff;isolation:isolate}
-.hero-bg{position:absolute;inset:0;z-index:-2}
-.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(18,16,14,.92) 0%,rgba(18,16,14,.78) 42%,rgba(18,16,14,.30) 72%,rgba(18,16,14,.10) 100%),linear-gradient(0deg,rgba(18,16,14,.62),transparent 45%)}
-.hero-inner{padding-block:6rem 7rem;width:100%}.hero-inner>*{max-width:820px}
-.eyebrow{display:flex;align-items:center;gap:1rem;font-size:.82rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase}
-.eyebrow::after{content:"";width:56px;height:2px;background:var(--terra)}
-.eyebrow.light{color:#F6F1E7}
-.eyebrow.dark{color:var(--terra-dark)}
-.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(3.4rem,7.2vw,6.4rem);line-height:1.02;letter-spacing:-.01em;margin:1.4rem 0 1.5rem;text-shadow:0 4px 40px rgba(0,0,0,.45)}
-.hero h1 em{font-style:italic;color:#F08A6B}
-.hero-sub{font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.55;max-width:620px;color:#FFF6E8}
-.hero-sub strong{color:#fff;text-decoration:underline;text-decoration-color:var(--terra);text-decoration-thickness:3px;text-underline-offset:5px}
-.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.4rem}
-.hero-meta{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2.6rem;font-weight:700;font-size:.98rem}
-.hero-meta span{display:flex;align-items:center;gap:.55rem}
-.dot{width:9px;height:9px;border-radius:50%;background:var(--terra);box-shadow:0 0 0 5px rgba(201,58,34,.30)}
-.illus{position:absolute;right:40px;bottom:4.6rem;z-index:3;font-size:.85rem;color:#fff;background:rgba(18,16,14,.62);padding:.35rem .9rem;border-radius:999px}
-/* info cards */
-.info{margin-top:-3.4rem;position:relative;z-index:5}
-.info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
-.info-card{background:var(--paper);border:1px solid var(--border);border-radius:20px;padding:1.35rem 1.5rem;box-shadow:var(--shadow-sm)}
-.info-card small{display:block;font-size:.74rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--terra-dark);margin-bottom:.45rem}
-.info-card p{font-weight:700;line-height:1.45}
-section{padding-block:6rem}
-.sec-head{max-width:760px;margin-bottom:3rem}
-.sec-head.center{margin-inline:auto;text-align:center}
-.sec-head.center .eyebrow{justify-content:center}
-.sec-head.center .eyebrow::before{content:"";width:56px;height:2px;background:var(--terra)}
-h2{font-family:var(--serif);font-weight:800;font-size:clamp(2.5rem,4.6vw,3.9rem);line-height:1.08;margin:1.1rem 0 1rem}
-h2 em{font-style:italic;color:var(--terra-dark)}
-.sec-head p{color:var(--muted);font-size:1.12rem}
-/* featured */
-.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
-.dish{background:var(--paper);border:1px solid var(--border);border-radius:26px;overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}
-.dish:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.dish figure{position:relative;aspect-ratio:4/3;overflow:hidden}
-.dish img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.dish:hover img{transform:scale(1.06)}
-.price-badge{position:absolute;top:1rem;right:1rem;background:var(--paper);color:var(--espresso);font-weight:800;border-radius:999px;padding:.45rem 1rem;box-shadow:var(--shadow-sm)}
-.tag{position:absolute;left:1rem;bottom:1rem;background:var(--terra-dark);color:var(--cream);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:.4rem .9rem}
-.dish-body{padding:1.6rem 1.7rem 1.8rem}
-.dish-body h3{font-family:var(--serif);font-size:1.65rem;line-height:1.15;margin-bottom:.55rem}
-.dish-body p{color:var(--muted)}
-.note{margin-top:1.6rem;color:var(--muted);font-size:.95rem}
-/* menu */
-.menu-sec{background:var(--green-deep);color:var(--cream);position:relative}
-.menu-sec .sec-head p{color:#CFC8BC}
-.menu-sec h2 em{color:#F08A6B}
-.tabs{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:2.6rem}
-.tab{border:1.5px solid rgba(246,241,231,.38);background:transparent;color:var(--cream);border-radius:999px;padding:.7rem 1.5rem;font:800 .95rem var(--sans);cursor:pointer;transition:all .2s}
-.tab:hover{border-color:var(--cream)}
-.tab.active{background:var(--terra);border-color:var(--terra);color:#FFF6E8}
-.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 3.5rem}
-.menu-item{display:flex;gap:1.2rem;align-items:center;background:rgba(246,241,231,.045);border:1px solid rgba(246,241,231,.13);border-radius:20px;padding:1rem 1.2rem}
-.menu-item img{width:92px;height:92px;object-fit:cover;border-radius:14px;flex:none}
-.menu-item h3{font-family:var(--serif);font-size:1.35rem;line-height:1.2}
-.menu-item p{color:#CFC8BC;font-size:.95rem;line-height:1.5}
-.menu-price{margin-left:auto;font-family:var(--serif);font-size:1.4rem;font-weight:800;color:#F6F1E7;white-space:nowrap}
-.menu-item.hide{display:none}
-/* story */
-.story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:4rem;align-items:center}
-.story-photo{position:relative}
-.story-photo img.main{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
-.stamp{position:absolute;top:-1.4rem;right:1.6rem;background:var(--terra);color:#FFF6E8;font-weight:800;border-radius:16px;padding:.9rem 1.3rem;transform:rotate(3deg);box-shadow:var(--shadow);text-align:center;line-height:1.3}
-.stamp small{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
-.route{display:flex;align-items:center;gap:1rem;margin:2rem 0;padding:1.4rem 1.6rem;background:var(--paper);border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow-sm)}
-.route b{font-family:var(--serif);font-size:1.3rem}
-.route small{display:block;color:var(--muted);font-weight:600}
-.route .arrow{flex:1;border-top:3px dotted var(--terra);position:relative;min-width:50px}
-.route .arrow::after{content:"›";position:absolute;right:-4px;top:-22px;font-size:2rem;color:var(--terra-dark);font-weight:800}
-.story-copy p{color:var(--muted);margin-bottom:1.1rem;font-size:1.1rem}
-.story-copy p strong{color:var(--espresso)}
-.stats{display:flex;gap:2.6rem;margin-top:2rem;flex-wrap:wrap}
-.stats b{font-family:var(--serif);font-size:2.2rem;display:block;line-height:1;color:var(--green)}
-.stats span{color:var(--muted);font-weight:700;font-size:.9rem}
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:1.1rem}
-.gal figure{position:relative;border-radius:22px;overflow:hidden;cursor:pointer}
-.gal figure.tall{grid-row:span 2}
-.gal figure.wide{grid-column:span 2}
-.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.gal figure:hover img{transform:scale(1.07)}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1.2rem 1rem;background:linear-gradient(transparent,rgba(18,16,14,.88));color:#fff;font-weight:800}
-/* why */
-.why-sec{background:var(--cream2)}
-.why{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
-.why-card{background:var(--paper);border:1px solid var(--border);border-radius:24px;padding:2rem 1.8rem;box-shadow:var(--shadow-sm)}
-.why-card .num{font-family:var(--serif);font-style:italic;font-size:2rem;color:var(--terra);line-height:1}
-.why-card h3{font-family:var(--serif);font-size:1.45rem;margin:.9rem 0 .6rem;line-height:1.2}
-.why-card p{color:var(--muted)}
-/* visit */
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
-.loc{border-radius:28px;padding:2.6rem;box-shadow:var(--shadow-sm)}
-.loc.new{background:var(--green);color:var(--cream)}
-.loc.old{background:var(--paper);border:1px solid var(--border)}
-.loc small{font-size:.76rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--terra)}
-.loc.new small{color:#F08A6B}
-.loc h3{font-family:var(--serif);font-size:2.3rem;margin:.7rem 0 .4rem}
-.loc address{font-style:normal;font-size:1.15rem;font-weight:700;line-height:1.55}
-.loc p{margin:.8rem 0 1.6rem;opacity:.85}
-.loc .row{display:flex;gap:.8rem;flex-wrap:wrap}
-/* faq */
-.faq{max-width:840px;margin-inline:auto}
-details{background:var(--paper);border:1px solid var(--border);border-radius:18px;padding:1.3rem 1.6rem;margin-bottom:.9rem}
-summary{font-weight:800;cursor:pointer;font-size:1.08rem}
-details p{color:var(--muted);margin-top:.7rem}
-/* final cta */
-.final{position:relative;color:#fff;text-align:center;isolation:isolate;padding-block:8rem}
-.final-bg{position:absolute;inset:0;z-index:-2}
-.final-bg img{width:100%;height:100%;object-fit:cover}
-.final::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(18,16,14,.78),rgba(18,16,14,.86))}
-.final h2{color:#fff}.final h2 em{color:#F08A6B}
-.final p{max-width:620px;margin:0 auto 2.4rem;color:#FFF6E8;font-size:1.18rem}
-.final .row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
-footer{background:var(--espresso2);color:#CFC8BC;padding-block:3.5rem 2.5rem}
-.foot{display:flex;justify-content:space-between;gap:2.5rem;flex-wrap:wrap}
-.foot .wordmark{color:var(--cream)}.foot .wordmark em{color:#F08A6B}
-.foot a{text-decoration:none;font-weight:700}.foot a:hover{color:#F08A6B}
-.foot-links{display:flex;gap:1.8rem;flex-wrap:wrap}
-.foot-base{border-top:1px solid rgba(246,241,231,.14);margin-top:2.5rem;padding-top:1.6rem;font-size:.92rem;display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
-/* lightbox */
-.lb{position:fixed;inset:0;background:rgba(18,16,14,.95);z-index:100;display:none;align-items:center;justify-content:center;flex-direction:column;gap:1rem;padding:2rem}
+:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
+.wrap{max-width:1280px;margin-inline:auto;padding-inline:40px}
+.disclaimer{background:var(--ink);color:var(--ivory-70);text-align:center;font-size:12.5px;letter-spacing:.04em;padding:8px 16px}
+.disclaimer b{color:var(--ivory);font-weight:600}
+header{position:sticky;top:0;z-index:60;background:var(--ivory);border-bottom:1px solid var(--line-dark)}
+.nav{display:flex;align-items:center;gap:36px;height:72px}
+.brand{font-family:var(--serif);font-weight:900;font-size:26px;text-decoration:none;line-height:1}
+.brand span{color:var(--ember)}
+.brand small{display:block;font-family:var(--sans);font-weight:600;font-size:10px;letter-spacing:.34em;text-transform:uppercase;margin-top:3px}
+.nav nav{display:flex;gap:30px;margin-left:auto}
+.nav nav a{text-decoration:none;font-weight:600;font-size:14.5px;padding:6px 0;border-bottom:2px solid transparent}
+.nav nav a:hover{border-color:var(--ember)}
+.btn{display:inline-block;background:var(--ember-btn);color:var(--ivory);text-decoration:none;font-weight:800;font-size:15.5px;padding:14px 28px;border-radius:999px;border:2px solid var(--ember-btn);transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--ivory)}
+.btn.small{padding:10px 22px;font-size:14.5px}
+.hero{display:grid;grid-template-columns:1.08fr .92fr;min-height:calc(100vh - 108px)}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:64px 56px 64px max(40px,calc((100vw - 1280px)/2 + 40px))}
+.hero-tag{font-weight:700;font-size:13px;letter-spacing:.22em;text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.hero-tag::before{content:"";width:44px;height:3px;background:var(--ember)}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(58px,7.4vw,116px);line-height:.94;letter-spacing:-.015em;margin:26px 0 28px;text-transform:uppercase}
+h1 em{font-style:italic;font-weight:700;text-transform:none;color:var(--ember)}
+.hero-copy p{font-size:19px;color:var(--ink-70);max-width:520px}
+.hero-copy p b{color:var(--ink)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.hero-photo{position:relative;min-height:520px}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rail{position:absolute;left:0;top:0;bottom:0;width:52px;background:var(--ink);color:var(--ivory);display:flex;align-items:center;justify-content:center}
+.rail span{writing-mode:vertical-rl;transform:rotate(180deg);font-size:12px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;white-space:nowrap}
+.rail i{color:var(--ember);font-style:normal}
+.photo-note{position:absolute;right:16px;bottom:14px;background:rgba(20,17,14,.78);color:var(--ivory);font-size:11.5px;padding:5px 12px;border-radius:999px}
+.info{background:var(--ink);color:var(--ivory)}
+.info-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.info-cell{padding:30px 28px;border-left:1px solid var(--line-light)}
+.info-cell:first-child{border-left:0;padding-left:0}
+.info-cell h3{font-family:var(--serif);font-size:21px;font-weight:600;margin-bottom:4px}
+.info-cell h3 em{color:var(--ember);font-style:italic}
+.info-cell p{font-size:14.5px;color:var(--ivory-70)}
+.info-cell a{color:var(--ivory);font-weight:600;text-decoration-color:var(--ember);text-underline-offset:4px}
+section{padding:104px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:60px}
+h2{font-family:var(--serif);font-weight:900;font-size:clamp(40px,4.6vw,66px);line-height:1.02;letter-spacing:-.01em}
+h2 em{font-style:italic;font-weight:700;color:var(--ember)}
+.sec-head p{max-width:380px;color:var(--ink-70);font-size:16.5px;padding-bottom:8px}
+.feat{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;padding:44px 0;border-top:1px solid var(--line-dark)}
+.feat.last{border-bottom:1px solid var(--line-dark)}
+.feat.flip{grid-template-columns:.85fr 1.15fr}
+.feat.flip .feat-img{order:2}
+.feat-img{position:relative}
+.feat-img img{width:100%;height:460px;object-fit:cover}
+.feat-num{position:absolute;top:16px;left:16px;z-index:2;font-family:var(--serif);font-style:italic;font-weight:700;font-size:34px;color:var(--ember-btn);line-height:1;background:var(--ivory);padding:10px 18px 12px;border-radius:999px;box-shadow:0 4px 18px rgba(20,17,14,.28)}
+.feat h3{font-family:var(--serif);font-size:clamp(32px,3.4vw,48px);font-weight:900;line-height:1.05;margin-bottom:14px}
+.feat p{color:var(--ink-70);max-width:440px;margin-bottom:22px}
+.feat .price{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--ember)}
+.price small{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--ink-70);letter-spacing:.06em;text-transform:uppercase;margin-left:10px}
+.menu-sec{background:var(--ink);color:var(--ivory)}
+.menu-sec .sec-head p{color:var(--ivory-70)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:52px}
+.tab{background:transparent;color:var(--ivory);border:1.5px solid var(--line-light);border-radius:999px;padding:10px 22px;font-family:var(--sans);font-weight:600;font-size:14.5px;cursor:pointer}
+.tab:hover{border-color:var(--ivory)}
+.tab[aria-selected="true"]{background:var(--ember-btn);border-color:var(--ember-btn);color:var(--ivory)}
+.ledger{display:grid;grid-template-columns:1fr 1fr;gap:8px 72px}
+.dish{padding:20px 0;border-bottom:1px solid var(--line-light)}
+.dish-top{display:flex;align-items:baseline;gap:12px}
+.dish h3{font-family:var(--serif);font-size:23px;font-weight:600}
+.dish .dots{flex:1;border-bottom:2px dotted rgba(244,237,225,.35);transform:translateY(-5px);min-width:24px}
+.dish .amt{font-family:var(--serif);font-size:23px;font-weight:700;color:var(--ember);white-space:nowrap}
+.dish p{color:var(--ivory-70);font-size:15px;margin-top:5px;max-width:460px}
+.dish.hide{display:none}
+.menu-note{margin-top:44px;font-size:14.5px;color:var(--ivory-70);border-left:3px solid var(--ember);padding-left:18px;max-width:680px}
+.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center;margin-bottom:84px}
+
+.story-grid p{color:var(--ink-70);margin-bottom:18px;font-size:17.5px}
+.story-grid p b{color:var(--ink)}
+.fireline{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;padding-top:34px}
+.fireline::before{content:"";position:absolute;top:8px;left:0;right:0;height:3px;background:var(--ink)}
+.stop{position:relative}
+.stop::before{content:"";position:absolute;top:-34px;left:0;width:19px;height:19px;border-radius:50%;background:var(--ivory);border:4px solid var(--ink)}
+.stop.hot::before{background:var(--ember);border-color:var(--ember)}
+.stop .yr{font-family:var(--serif);font-weight:900;font-size:38px;line-height:1}
+.stop.hot .yr{color:var(--ember)}
+.stop h3{font-size:16px;font-weight:700;margin:8px 0 4px}
+.stop p{font-size:14.5px;color:var(--ink-70)}
+.gallery-sec{padding-top:0}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
+.gal button{border:0;padding:0;cursor:pointer;overflow:hidden;background:var(--ink);position:relative;font-family:var(--sans)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gal button:hover img{transform:scale(1.05)}
+.gal .tall{grid-row:span 2}
+.gal .wide{grid-column:span 2}
+.gal figcaption{position:absolute;left:14px;bottom:12px;background:rgba(20,17,14,.78);color:var(--ivory);font-size:12.5px;font-weight:600;padding:4px 12px;border-radius:999px}
+.why{border-top:1px solid var(--line-dark)}
+.why-row{display:grid;grid-template-columns:110px 1fr 1.2fr;gap:40px;align-items:baseline;padding:36px 0;border-bottom:1px solid var(--line-dark)}
+.why-row .n{font-family:var(--serif);font-style:italic;font-weight:700;font-size:34px;color:var(--ember)}
+.why-row h3{font-family:var(--serif);font-size:30px;font-weight:900;line-height:1.1}
+.why-row p{color:var(--ink-70)}
+.loc-sec{background:var(--ink);color:var(--ivory)}
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.station{border:1.5px solid var(--line-light);padding:48px 44px}
+.station.new{border-color:var(--ember);border-width:2.5px}
+.station .flag{display:inline-block;background:var(--ember-btn);color:var(--ivory);font-weight:700;font-size:12px;letter-spacing:.18em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:22px}
+.station .flag.plain{background:transparent;border:1.5px solid var(--line-light);color:var(--ivory-70)}
+.station h3{font-family:var(--serif);font-weight:900;font-size:clamp(36px,3.6vw,52px);line-height:1.02;margin-bottom:16px}
+.station address{font-style:normal;font-size:18px;color:var(--ivory-70);line-height:1.65;margin-bottom:8px}
+.station .meta{font-size:15px;color:var(--ivory-70);margin-bottom:30px}
+.station .meta a{color:var(--ivory);font-weight:600;text-decoration-color:var(--ember);text-underline-offset:4px}
+.station .row{display:flex;gap:12px;flex-wrap:wrap}
+.btn.light-ghost{background:transparent;color:var(--ivory);border-color:var(--ivory)}
+.btn.light-ghost:hover{background:var(--ivory);color:var(--ink)}
+.faq{min-width:0}
+details{border-bottom:1px solid var(--line-dark)}
+details:first-of-type{border-top:1px solid var(--line-dark)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 4px;font-family:var(--serif);font-size:24px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);font-size:28px;color:var(--ember);flex:none}
+details[open] summary::after{content:"–"}
+details p{padding:0 4px 28px;color:var(--ink-70);max-width:700px}
+details a{font-weight:600;text-decoration-color:var(--ember);text-underline-offset:4px}
+.final{position:relative;padding:150px 0;color:var(--ivory);text-align:center;overflow:hidden;border-top:1px solid var(--line-light)}
+.final .wrap{position:relative;z-index:2}
+.final h2{font-size:clamp(46px,6vw,84px);margin-bottom:20px}
+.final p{color:var(--ivory-70);max-width:520px;margin:0 auto 38px;font-size:18px}
+.final .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+footer{background:var(--ink);color:var(--ivory);padding:72px 0 0}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:56px;padding-bottom:56px}
+.foot .brand{color:var(--ivory);font-size:34px}
+.foot p{color:var(--ivory-70);font-size:15px;margin-top:16px;max-width:340px}
+.foot h4{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--ivory-70);margin-bottom:18px}
+.foot ul{list-style:none}
+.foot li{margin-bottom:11px;font-size:15.5px}
+.foot a{text-decoration:none}
+.foot a:hover{text-decoration:underline;text-decoration-color:var(--ember);text-underline-offset:4px}
+.foot-base{border-top:1px solid var(--line-light);padding:24px 0 30px;font-size:13.5px;color:var(--ivory-70);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(20,17,14,.94);display:none;align-items:center;justify-content:center;flex-direction:column;gap:16px;padding:32px}
 .lb.open{display:flex}
-.lb img{max-width:min(1000px,92vw);max-height:78vh;border-radius:18px}
-.lb p{color:var(--cream);font-weight:800}
-.lb button{position:absolute;top:1.4rem;right:1.6rem;background:var(--terra);border:0;border-radius:999px;width:48px;height:48px;font-size:1.3rem;font-weight:800;cursor:pointer;color:#FFF6E8}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
-.reveal.in{opacity:1;transform:none}
+.lb img{max-width:min(920px,100%);max-height:78vh;object-fit:contain}
+.lb p{color:var(--ivory);font-family:var(--serif);font-size:22px;font-style:italic}
+.lb button{position:absolute;top:20px;right:24px;background:var(--ember-btn);color:var(--ivory);border:0;width:46px;height:46px;border-radius:50%;font-size:20px;cursor:pointer}
+html.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+html.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.js .reveal{opacity:1;transform:none;transition:none}.gal img{transition:none}}
+
+.mobile-nav{display:none}
+.illus{position:absolute;right:14px;bottom:14px;background:rgba(20,17,14,.82);color:var(--ivory);font-size:11.5px;font-weight:600;padding:5px 12px;border-radius:999px;z-index:2}
+.story-img{position:relative}
+.story-img img{width:100%;height:520px;object-fit:cover}
+.h2-solid em{font-style:normal;color:inherit}
+.h2-ember-solid em{font-style:normal}
+.dish.closing{background:rgba(217,72,31,.14);border:1.5px solid var(--ember);padding:26px 28px;margin-top:20px;align-self:start}
+.dish.closing h3{font-family:var(--serif);font-size:26px;font-weight:900;line-height:1.15;margin-bottom:8px}
+.dish.closing h3 em{color:var(--ember);font-style:italic}
+.dish.closing p{color:var(--ivory-70);font-size:15px;margin-bottom:16px}
+.dish.closing a{color:var(--ivory);font-weight:700;text-decoration-color:var(--ember);text-underline-offset:4px}
+.faq-grid{display:grid;grid-template-columns:1.55fr .85fr;gap:64px;align-items:start}
+.faq-side{background:var(--ink);color:var(--ivory);padding:40px 36px}
+.faq-side h3{font-family:var(--serif);font-size:30px;font-weight:900;line-height:1.1;margin-bottom:18px}
+.faq-side h3 em{color:var(--ember);font-style:italic}
+.faq-side p{color:var(--ivory-70);font-size:15.5px;margin-bottom:14px}
+.faq-side p b{color:var(--ivory)}
+.faq-side a{color:var(--ivory);font-weight:700;text-decoration-color:var(--ember);text-underline-offset:4px}
+.faq-side .rule{height:1px;background:var(--line-light);margin:22px 0}
+.gal{grid-auto-flow:dense}
+.gal-tile{background:var(--ink);color:var(--ivory);display:flex;flex-direction:column;justify-content:center;padding:28px 32px;text-decoration:none}
+.gal-tile strong{font-family:var(--serif);font-size:30px;font-weight:900;line-height:1.1;display:block;margin-bottom:10px}
+.gal-tile strong em{color:var(--ember);font-style:italic}
+.gal-tile span{color:var(--ivory-70);font-size:14.5px}
+.final{background:var(--ink)}
+.final::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--ember)}
+.final .kick{font-weight:800;font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--ember);margin-bottom:26px}
 @media(max-width:1020px){
- .links{display:none}
- .info-grid{grid-template-columns:1fr 1fr}
- .feat{grid-template-columns:1fr}
- .menu-grid{grid-template-columns:1fr}
- .story-grid,.visit{grid-template-columns:1fr}
- .why{grid-template-columns:1fr 1fr}
- .gal{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+.hero{grid-template-columns:1fr;min-height:0}
+.hero-copy{padding:56px 40px}
+.hero-photo{min-height:440px}
+.info-grid{grid-template-columns:1fr 1fr}
+.info-cell{padding:26px 24px;border-top:1px solid var(--line-light)}
+.info-cell:first-child{padding-left:24px}
+.ledger{grid-template-columns:1fr}
+.story-grid{grid-template-columns:1fr;gap:44px}
+.loc-grid{grid-template-columns:1fr}
+.faq-grid{grid-template-columns:1fr;gap:44px}
+.foot{grid-template-columns:1fr 1fr}
 }
-@media(max-width:640px){
- .wrap{padding-inline:20px}
- section{padding-block:4rem}
- .wordmark{font-size:.95rem;white-space:nowrap}
- .nav{flex-wrap:wrap;row-gap:.6rem}
- .links{display:flex;order:3;width:100%;justify-content:space-between;gap:1rem;font-size:.92rem}
- .btn-call{padding:.6rem .95rem;font-size:.82rem;margin-left:auto}
- .hero{min-height:92vh}
- .hero-inner{padding-block:4rem 6.5rem}
- .hero-ctas .btn{flex:1}
- .illus{right:20px;bottom:1rem}
- .info-grid,.why{grid-template-columns:1fr}
- .info{margin-top:-2.6rem}
- .gal{grid-auto-rows:170px}
- .menu-item img{width:72px;height:72px}
- .loc{padding:1.9rem}
- .route{flex-direction:column;align-items:flex-start}
- .route .arrow{width:100%}
+@media(max-width:680px){
+body{font-size:16px}
+.wrap{padding-inline:20px}
+section{padding:68px 0}
+.nav{gap:16px;height:64px}
+.nav nav{display:none}
+.mobile-nav{display:flex;gap:4px;overflow-x:auto;padding:0 12px 10px;scrollbar-width:none}
+.mobile-nav::-webkit-scrollbar{display:none}
+.mobile-nav a{flex:none;text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border:1.5px solid var(--line-dark);border-radius:999px}
+.mobile-nav a:active{background:var(--ink);color:var(--ivory)}
+.brand{font-size:22px}
+.nav .btn{margin-left:auto;font-size:13px;padding:10px 16px;white-space:nowrap}
+.brand{white-space:nowrap}
+.brand small{letter-spacing:.22em;white-space:nowrap}
+.hero{grid-template-columns:minmax(0,1fr)}
+.hero-copy{padding:48px 20px 52px;min-width:0}
+.hero-tag{font-size:11.5px;letter-spacing:.16em;white-space:nowrap}
+h1{font-size:min(56px,13.8vw)}
+.hero-photo{min-height:360px}
+.rail{width:40px}
+.info-grid{grid-template-columns:1fr}
+.info-cell{border-left:0;padding:22px 0}
+.info-cell:first-child{padding-left:0}
+.sec-head{flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:40px}
+.feat,.feat.flip{grid-template-columns:1fr;gap:34px;padding:36px 0}
+.feat.flip .feat-img{order:0}
+.feat-img img{height:300px}
+.story-img img{height:340px}
+.fireline{grid-template-columns:1fr 1fr;gap:36px 24px}
+.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+.gal .tall{grid-row:span 1}
+.gal .wide{grid-column:span 2}
+.fireline::before{display:none}
+.stop::before{position:static;display:block;margin-bottom:14px}
+.why-row{grid-template-columns:56px 1fr;gap:8px 18px}
+.why-row p{grid-column:2}
+.station{padding:36px 26px}
+.foot{grid-template-columns:1fr;gap:40px}
+.final{padding:96px 0}
+summary{font-size:20px}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
-
-.menu-item .ph{width:92px;height:92px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;background:#211E1A;color:#F6F1E7;font-family:var(--serif);font-style:italic;font-size:2rem;border:1px solid rgba(246,241,231,.22)}
-@media(max-width:640px){.menu-item .ph{width:72px;height:72px}}
-
-/* PREMIUM 2+1 — Charcoal #1B1815 + Ivory #F6F1E7 foundation, Ember #C93A22 accent only */
-body{letter-spacing:.002em}
-.concept{letter-spacing:.04em;font-size:.82rem;text-transform:uppercase}
-.concept::after{content:"";display:block;width:44px;height:2px;background:var(--terra);margin:.45rem auto 0}
-header{border-bottom:1px solid var(--border);box-shadow:0 1px 0 rgba(27,24,21,.04)}
-.hero-bg img{filter:saturate(1.08) contrast(1.06)}
-.hero h1{letter-spacing:-.018em}
-.eyebrow::after,.sec-head.center .eyebrow::before{height:2px}
-.btn{letter-spacing:.01em}
-.btn-terra{box-shadow:0 16px 36px rgba(201,58,34,.34)}
-.btn-outline{backdrop-filter:blur(4px)}
-.info-card{border-top:3px solid var(--espresso)}
-.info-card:nth-child(1){border-top-color:var(--terra)}
-section{padding-block:6.5rem}
-h2{letter-spacing:-.015em}
-.dish,.why-card,details{box-shadow:0 18px 44px rgba(27,24,21,.10)}
-.dish img,.gal img,.story-photo img.main{filter:saturate(1.06) contrast(1.04)}
-.tag{background:var(--espresso)}
-.price-badge{color:var(--terra-dark)}
-.menu-sec{background:linear-gradient(180deg,#171512,#12100E)}
-.menu-item{background:rgba(246,241,231,.04);border-color:rgba(246,241,231,.12);transition:border-color .2s,background .2s}
-.menu-item:hover{border-color:rgba(240,138,107,.55);background:rgba(246,241,231,.065)}
-.tab.active{box-shadow:0 10px 26px rgba(201,58,34,.35)}
-.stamp{background:var(--terra);box-shadow:0 18px 40px rgba(201,58,34,.35)}
-.stats b{color:var(--espresso)}
-.stats div:first-child b{color:var(--terra-dark)}
-.why-sec{background:var(--cream2)}
-.why-card .num{color:var(--terra-dark)}
-.loc.new{background:var(--espresso)}
-.loc{box-shadow:0 22px 50px rgba(27,24,21,.14)}
-summary::marker{color:var(--terra)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
-::selection{background:var(--terra);color:#fff}
-@media(max-width:640px){section{padding-block:4.25rem}}
-</style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</style>
 </head>
 <body>
-<div class="concept">Independent concept redesign — not affiliated with Blasian Grill</div>
-<header>
- <div class="wrap nav">
-  <a class="wordmark" href="#">Blasian Grill <em>Hibachi</em></a>
-  <nav class="links"><a href="#menu">Menu</a><a href="#story">Story</a><a href="#gallery">Gallery</a><a href="#why">Why us</a><a href="#visit">Visit</a></nav>
-  <a class="btn btn-terra btn-call" href="https://order.toasttab.com/online/blasians-hibachi-obetz-4396-groveport-rd" target="_blank" rel="noopener">Order Online</a>
- </div>
+<div class="disclaimer"><b>Independent concept redesign</b> — not affiliated with Blasian Grill. Concept demo only; food photos are illustrative.</div>
+<header><div class="wrap nav">
+<a class="brand" href="#top">Blasian<span>.</span><small>Grill Hibachi</small></a>
+<nav aria-label="Main"><a href="#menu">Menu</a><a href="#story">Story</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><a href="#faq">FAQ</a></nav>
+<a class="btn small" href="https://order.toasttab.com/online/blasiangrill-801-harrisburg-pike" target="_blank" rel="noopener">Order Online — Columbus</a>
+</div>
+<nav class="mobile-nav" aria-label="Sections"><a href="#menu">Menu</a><a href="#story">Story</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><a href="#faq">FAQ</a></nav>
 </header>
-
+<main id="top">
 <div class="hero">
- <div class="hero-bg"><img src="assets/grill.jpg" alt="Hibachi grill with flames rising over vegetables"></div>
- <div class="wrap hero-inner">
-  <p class="eyebrow light">Hibachi · Obetz, Ohio</p>
-  <h1>Columbus loved it.<br><em>Obetz, it’s your turn.</em></h1>
-  <p class="hero-sub">Blasian Grill has opened its <strong>second home in Obetz</strong> — hibachi chicken, steak and shrimp off the grill, fried rice, wings and plenty of yum yum sauce.</p>
-  <div class="hero-ctas">
-   <a class="btn btn-terra" href="https://order.toasttab.com/online/blasians-hibachi-obetz-4396-groveport-rd" target="_blank" rel="noopener">Order in Obetz</a>
-   <a class="btn btn-outline" href="#menu">See the Menu</a>
-  </div>
-  <div class="hero-meta">
-   <span><i class="dot"></i> Now open in Obetz</span>
-   <span>4418 Groveport Rd, Unit D</span>
-   <span>Open Monday–Saturday*</span>
-  </div>
- </div>
- <p class="illus">Food photos are illustrative.</p>
+<div class="hero-copy">
+<p class="hero-tag">Now open · Obetz, Ohio</p>
+<h1>The grill<br>is <em>lit</em><br>in Obetz.</h1>
+<p>Blasian Grill Hibachi has opened its <b>second home</b> at Orchard 38 — <b>4418 Groveport Rd, Unit D</b>. Same fire Columbus knows, now on your side of town.</p>
+<div class="hero-cta">
+<a class="btn" href="#menu">See the Menu</a>
+<a class="btn ghost" href="https://order.toasttab.com/online/blasiangrill-801-harrisburg-pike" target="_blank" rel="noopener">Order Online — Columbus</a>
+</div></div>
+<div class="hero-photo">
+<img src="assets/grill.jpg" alt="Flames rising over a hibachi grill as vegetables cook (illustrative photo)">
+<div class="rail" aria-hidden="true"><span>Obetz <i>·</i> Columbus <i>·</i> Since 2017 cart</span></div>
+<span class="photo-note">Illustrative photo</span>
+</div></div>
+
+<div class="info"><div class="wrap info-grid">
+<div class="info-cell"><h3>Opened <em>17 Dec 2026</em></h3><p>Second location, at Orchard 38 in Obetz.</p></div>
+<div class="info-cell"><h3>4418 Groveport Rd</h3><p>Unit D, Obetz, OH 43207. <a href="https://www.google.com/maps/search/?api=1&amp;query=4418+Groveport+Rd+Unit+D+Obetz+OH+43207" target="_blank" rel="noopener">Get directions</a></p></div>
+<div class="info-cell"><h3>Mon–Sat*</h3><p>Open Monday to Saturday. *Daily hours to be confirmed by the owner.</p></div>
+<div class="info-cell"><h3>@blasiangrill</h3><p>Follow along on <a href="https://www.instagram.com/blasiangrill" target="_blank" rel="noopener">Instagram</a> for the latest from the grill.</p></div>
+</div></div>
+
+<section><div class="wrap">
+<div class="sec-head reveal"><h2>Start with<br>these <em>three.</em></h2><p>If it is your first visit, begin here. The plates to order without even looking at the menu. Photos are illustrative.</p></div>
+<article class="feat reveal">
+<div class="feat-img"><span class="feat-num">No.1</span><img src="assets/trio.jpg" alt="The Trio — steak, chicken and shrimp with fried rice and vegetables (illustrative photo)"><span class="illus">Illustrative photo</span></div>
+<div><h3>The Trio</h3><p>Steak, chicken and shrimp on one plate, with fried rice and vegetables off the grill. The whole menu in a single order.</p><p class="price">$24*<small>Guide price</small></p></div>
+</article>
+<article class="feat flip reveal">
+<div class="feat-img"><span class="feat-num">No.2</span><img src="assets/chicken.jpg" alt="Chicken hibachi plate with rice and vegetables (illustrative photo)"><span class="illus">Illustrative photo</span></div>
+<div><h3>Chicken Hibachi</h3><p>The classic. Grilled chicken with your choice of rice or noodles and vegetables, cooked to order on the flat top.</p><p class="price">$12*<small>Guide price</small></p></div>
+</article>
+<article class="feat last reveal">
+<div class="feat-img"><span class="feat-num">No.3</span><img src="assets/wings.jpg" alt="Glazed jumbo chicken wings (illustrative photo)"><span class="illus">Illustrative photo</span></div>
+<div><h3>Blasian Wings</h3><p>Jumbo wings in Sweet Heat, Sweet Chili or Naked. There is also a meal deal: 5 wings, rice and a drink for $15*.</p><p class="price">from $10*<small>Guide price</small></p></div>
+</article>
+</div></section>
+
+<section class="menu-sec" id="menu"><div class="wrap">
+<div class="sec-head reveal"><h2>Pick your protein.<br>We&rsquo;ll fire <em>the grill.</em></h2><p>Hibachi plates, wings, family packs and catering pans. Prices are a guide from the online menu — marked * for the owner to confirm.</p></div>
+<div class="tabs" role="tablist" aria-label="Menu categories">
+<button class="tab" role="tab" aria-selected="true" data-filter="all">Everything</button>
+<button class="tab" role="tab" aria-selected="false" data-filter="hibachi">Hibachi plates</button>
+<button class="tab" role="tab" aria-selected="false" data-filter="combo">Combos &amp; family</button>
+<button class="tab" role="tab" aria-selected="false" data-filter="wings">Wings &amp; starters</button>
+<button class="tab" role="tab" aria-selected="false" data-filter="fresh">Salads &amp; sips</button>
 </div>
-
-<div class="wrap info">
- <div class="info-grid">
-  <div class="info-card"><small>Now open</small><p>Opened December 17, 2026 at Orchard 38</p></div>
-  <div class="info-card"><small>Find us</small><p>4418 Groveport Rd, Unit D, Obetz, OH 43207</p></div>
-  <div class="info-card"><small>Open</small><p>Monday–Saturday*</p></div>
-  <div class="info-card"><small>First home</small><p>801 Harrisburg Pike, Columbus — still serving</p></div>
- </div>
+<div class="ledger" id="ledger">
+<div class="dish" data-cat="hibachi"><div class="dish-top"><h3>Chicken Hibachi</h3><span class="dots"></span><span class="amt">$12*</span></div><p>Rice or noodles, your choice of vegetables.</p></div>
+<div class="dish" data-cat="hibachi"><div class="dish-top"><h3>Veggie Hibachi</h3><span class="dots"></span><span class="amt">$12*</span></div><p>Steamed or fried rice or noodles, pick your veggies.</p></div>
+<div class="dish" data-cat="hibachi"><div class="dish-top"><h3>Shrimp Hibachi</h3><span class="dots"></span><span class="amt">$16*</span></div><p>Hibachi shrimp with rice and vegetables.</p></div>
+<div class="dish" data-cat="hibachi"><div class="dish-top"><h3>NY Strip Steak Hibachi</h3><span class="dots"></span><span class="amt">$16*</span></div><p>Seared steak, fried rice and vegetables.</p></div>
+<div class="dish" data-cat="hibachi"><div class="dish-top"><h3>Salmon Hibachi</h3><span class="dots"></span><span class="amt">$16*</span></div><p>Hibachi salmon with rice and vegetables.</p></div>
+<div class="dish" data-cat="combo"><div class="dish-top"><h3>The Trio</h3><span class="dots"></span><span class="amt">$24*</span></div><p>Steak, chicken and shrimp on one plate.</p></div>
+<div class="dish" data-cat="combo"><div class="dish-top"><h3>Shrimp &amp; Chicken Combo</h3><span class="dots"></span><span class="amt">$18*</span></div><p>Two favourites, fried rice and vegetables.</p></div>
+<div class="dish" data-cat="combo"><div class="dish-top"><h3>Teriyaki Chicken Family Pack</h3><span class="dots"></span><span class="amt">$50*</span></div><p>Feeds about 4–6: chicken fried rice, two veggie sides, 4 egg rolls, 4 drinks and yum yum.</p></div>
+<div class="dish" data-cat="combo"><div class="dish-top"><h3>Catering Pans</h3><span class="dots"></span><span class="amt">from $360*</span></div><p>30 servings, pan style — chicken from $360*, NY strip or shrimp from $480*, with rice, vegetables and yum yum.</p></div>
+<div class="dish" data-cat="wings"><div class="dish-top"><h3>Blasian Wings</h3><span class="dots"></span><span class="amt">from $10*</span></div><p>Sweet Heat, Sweet Chili or Naked. Meal deal: 5 wings, rice and a drink, $15*.</p></div>
+<div class="dish" data-cat="wings"><div class="dish-top"><h3>Blasian Noodles</h3><span class="dots"></span><span class="amt">$5*</span></div><p>Stir-fried noodles, the side everyone adds.</p></div>
+<div class="dish" data-cat="wings"><div class="dish-top"><h3>Veggie Spring Rolls</h3><span class="dots"></span><span class="amt">$3.50*</span></div><p>An order of two, crisp and hot.</p></div>
+<div class="dish" data-cat="wings"><div class="dish-top"><h3>Blasian Soup</h3><span class="dots"></span><span class="amt">$2–4*</span></div><p>Traditional hibachi-style soup with mushroom and green onion.</p></div>
+<div class="dish" data-cat="fresh"><div class="dish-top"><h3>Blasian Salad</h3><span class="dots"></span><span class="amt">$15*</span></div><p>Topped with hibachi shrimp or NY strip steak, house ginger dressing.</p></div>
+<div class="dish" data-cat="fresh"><div class="dish-top"><h3>Blasian-Aid</h3><span class="dots"></span><span class="amt">$5*</span></div><p>The house-made drink to cool the Sweet Heat down.</p></div>
+<div class="dish closing" data-cat="closing"><h3>Feeding a crowd? <em>Ask about catering.</em></h3><p>Family packs for about 4–6 and catering pans for 30. All prices marked * are a guide from the online menu — the owner will confirm final prices.</p><a href="mailto:BlasianGrill@gmail.com">Email BlasianGrill@gmail.com</a></div>
 </div>
+<p class="menu-note">* Guide prices from the online menu. The owner will confirm the full menu and final prices for both locations — nothing here is a promise until they do.</p>
+</div></section>
 
-<section>
- <div class="wrap">
-  <div class="sec-head reveal">
-   <p class="eyebrow dark">Off the grill</p>
-   <h2>Start with <em>these three</em></h2>
-   <p>The big trio plate, the chicken hibachi Columbus knows, and the jumbo wings, three ways.</p>
-  </div>
-  <div class="feat">
-   <article class="dish reveal">
-    <figure><img src="assets/trio.jpg" alt="Hibachi trio plate with steak, chicken, shrimp, fried rice and vegetables"><span class="price-badge">$24*</span><span class="tag">The boss plate</span></figure>
-    <div class="dish-body"><h3>The Trio</h3><p>New York strip steak, chicken and shrimp together with fried rice and vegetables. Bring an appetite.</p></div>
-   </article>
-   <article class="dish reveal">
-    <figure><img src="assets/chicken2.jpg" alt="Chicken hibachi with fried rice, vegetables and yum yum sauce"><span class="price-badge">$12*</span><span class="tag">The classic</span></figure>
-    <div class="dish-body"><h3>Chicken Hibachi</h3><p>Hibachi chicken with your choice of vegetables, over steamed or fried rice — or noodles.</p></div>
-   </article>
-   <article class="dish reveal">
-    <figure><img src="assets/wings.jpg" alt="Glazed jumbo chicken wings with green onion"><span class="price-badge">from $10*</span><span class="tag">Jumbo wings</span></figure>
-    <div class="dish-body"><h3>Blasian Wings</h3><p>Fresh jumbo wings fried hard — Sweet Heat with house spicy chili oil, Sweet Chili, or Naked in the house rub.</p></div>
-   </article>
-  </div>
-  <p class="note">* Guide prices from the online menu — please confirm when you order. Food photos are illustrative, not the restaurant’s own dishes.</p>
- </div>
-</section>
+<section id="story"><div class="wrap">
+<div class="story-grid">
+<div class="story-img reveal"><img src="assets/chicken2.jpg" alt="Grilled chicken sliced over fried rice with vegetables and yum yum sauce (illustrative photo)"><span class="illus">Illustrative photo</span></div>
+<div class="reveal">
+<h2 class="h2-solid" style="margin-bottom:26px">From a food cart<br>to <em>two restaurants.</em></h2>
+<p>Co-founders <b>Joe Russell</b> and <b>Kosal Long</b> started Blasian Grill as a food cart in <b>2017</b>. The cart became a truck. The truck became a restaurant.</p>
+<p>The first restaurant opened in <b>2024</b> at <b>801 Harrisburg Pike, Columbus</b>. On <b>December 17, 2026</b>, the second opened in Obetz — the same grill, a new neighbourhood to feed.</p>
+<p>Nine years from cart to two doors. That is the whole story, and it is still being written.</p>
+</div></div>
+<div class="fireline reveal" aria-label="Blasian Grill journey">
+<div class="stop"><p class="yr">2017</p><h3>The food cart</h3><p>Joe and Kosal start small — one cart, one grill.</p></div>
+<div class="stop"><p class="yr">Then</p><h3>The truck</h3><p>The cart grows into a food truck, and the following grows with it.</p></div>
+<div class="stop"><p class="yr">2024</p><h3>Columbus</h3><p>First restaurant opens at 801 Harrisburg Pike.</p></div>
+<div class="stop hot"><p class="yr">2026</p><h3>Obetz</h3><p>Second home opens 17 December at Orchard 38, Groveport Rd.</p></div>
+</div>
+</div></section>
 
-<section class="menu-sec" id="menu">
- <div class="wrap">
-  <div class="sec-head reveal">
-   <p class="eyebrow light">The menu</p>
-   <h2>Pick your protein. <em>We’ll fire the grill.</em></h2>
-   <p>Every hibachi plate starts with your choice of steamed rice, fried rice or noodles, plus vegetables and yum yum sauce.</p>
-  </div>
-  <div class="tabs" role="tablist">
-   <button class="tab active" data-f="all">Everything</button>
-   <button class="tab" data-f="hibachi">Hibachi plates</button>
-   <button class="tab" data-f="combo">Combos &amp; family</button>
-   <button class="tab" data-f="starters">Wings &amp; starters</button>
-   <button class="tab" data-f="fresh">Salads &amp; sips</button>
-  </div>
-  <div class="menu-grid">
-   <div class="menu-item" data-cat="hibachi"><img src="assets/chicken2.jpg" alt="Chicken hibachi plate"><div><h3>Chicken Hibachi</h3><p>Rice or noodles, your choice of vegetables.</p></div><span class="menu-price">$12*</span></div>
-   <div class="menu-item" data-cat="hibachi"><img src="assets/veggie.jpg" alt="Vegetable fried rice"><div><h3>Veggie Hibachi</h3><p>Steamed or fried rice or noodles, pick your veggies.</p></div><span class="menu-price">$12*</span></div>
-   <div class="menu-item" data-cat="hibachi"><img src="assets/shrimp.jpg" alt="Shrimp hibachi with fried rice and vegetables"><div><h3>Shrimp Hibachi</h3><p>Hibachi shrimp with rice and vegetables.</p></div><span class="menu-price">$16*</span></div>
-   <div class="menu-item" data-cat="hibachi"><img src="assets/steak.jpg" alt="Steak hibachi with fried rice and vegetables"><div><h3>NY Strip Steak Hibachi</h3><p>Seared steak, fried rice and vegetables.</p></div><span class="menu-price">$16*</span></div>
-   <div class="menu-item" data-cat="hibachi"><img src="assets/salmon.jpg" alt="Salmon hibachi with fried rice and salad"><div><h3>Salmon Hibachi</h3><p>Hibachi salmon with rice and vegetables.</p></div><span class="menu-price">$16*</span></div>
-   <div class="menu-item" data-cat="combo"><img src="assets/trio.jpg" alt="Trio hibachi plate"><div><h3>The Trio</h3><p>Steak, chicken and shrimp on one plate.</p></div><span class="menu-price">$24*</span></div>
-   <div class="menu-item" data-cat="combo"><img src="assets/hero.jpg" alt="Hibachi combo plate with rice, noodles and vegetables"><div><h3>Shrimp &amp; Chicken Combo</h3><p>Two favourites, fried rice and vegetables.</p></div><span class="menu-price">$18*</span></div>
-   <div class="menu-item" data-cat="combo"><img src="assets/chicken.jpg" alt="Teriyaki chicken with rice and vegetables"><div><h3>Teriyaki Chicken Family Pack</h3><p>Feeds about 4–6: chicken fried rice, two veggie sides, 4 egg rolls, 4 drinks and yum yum.</p></div><span class="menu-price">$50*</span></div>
-   <div class="menu-item" data-cat="combo"><img src="assets/grill.jpg" alt="Hibachi grill flames"><div><h3>Catering Pans</h3><p>30 servings, pan style — chicken, NY strip or shrimp with rice, vegetables and yum yum.</p></div><span class="menu-price">from $360*</span></div>
-   <div class="menu-item" data-cat="starters"><img src="assets/wings.jpg" alt="Glazed jumbo wings"><div><h3>Blasian Wings</h3><p>Sweet Heat, Sweet Chili or Naked. Meal deal: 5 wings, rice and a drink, $15*.</p></div><span class="menu-price">from $10*</span></div>
-   <div class="menu-item" data-cat="starters"><img src="assets/noodles.jpg" alt="Stir-fried noodles with vegetables"><div><h3>Blasian Noodles</h3><p>Stir-fried noodles, the side everyone adds.</p></div><span class="menu-price">$5*</span></div>
-   <div class="menu-item" data-cat="starters"><img src="assets/rolls.jpg" alt="Fried vegetable spring rolls with dipping sauce"><div><h3>Veggie Spring Rolls</h3><p>An order of two, crisp and hot.</p></div><span class="menu-price">$3.50*</span></div>
-   <div class="menu-item" data-cat="starters"><img src="assets/soup.jpg" alt="Hibachi soup with mushroom and green onion"><div><h3>Blasian Soup</h3><p>Traditional hibachi-style soup with mushroom and green onion.</p></div><span class="menu-price">$2–4*</span></div>
-   <div class="menu-item" data-cat="fresh"><img src="assets/salad.jpg" alt="Shrimp salad with ginger dressing"><div><h3>Blasian Salad</h3><p>Topped with hibachi shrimp or NY strip steak, house ginger dressing.</p></div><span class="menu-price">$15*</span></div>
-   <div class="menu-item" data-cat="fresh"><img src="assets/aid.jpg" alt="House-made Blasian-Aid drink"><div><h3>Blasian-Aid</h3><p>The house-made drink to cool the Sweet Heat down.</p></div><span class="menu-price">$5*</span></div>
-  </div>
-  <p class="note" style="color:#CFC8BC">* Guide prices from the Obetz online menu — owner to confirm the full menu and prices.</p>
- </div>
-</section>
+<section class="gallery-sec" id="gallery"><div class="wrap">
+<div class="sec-head reveal"><h2 class="h2-solid">Hot grill,<br><em>full plates.</em></h2><p>A look at the food. Photos are illustrative — come and see the real thing. Tap any photo to view it larger.</p></div>
+<div class="gal reveal" id="gal">
+<button class="wide" data-cap="Salmon Hibachi"><img src="assets/salmon.jpg" alt="Salmon hibachi with fried rice and salad (illustrative)"><figcaption>Salmon Hibachi</figcaption></button>
+<button data-cap="Veggie Spring Rolls"><img src="assets/rolls.jpg" alt="Crisp veggie spring rolls with dipping sauce (illustrative)"><figcaption>Spring Rolls</figcaption></button>
+<button data-cap="Blasian Soup"><img src="assets/soup.jpg" alt="Hibachi soup with mushroom and green onion (illustrative)"><figcaption>Blasian Soup</figcaption></button>
+<button data-cap="Shrimp Hibachi"><img src="assets/shrimp.jpg" alt="Shrimp hibachi plate with rice (illustrative)"><figcaption>Shrimp Hibachi</figcaption></button>
+<button data-cap="Blasian Noodles"><img src="assets/noodles.jpg" alt="Bowl of stir-fried noodles (illustrative)"><figcaption>Blasian Noodles</figcaption></button>
+<button data-cap="NY Strip Steak Hibachi"><img src="assets/steak.jpg" alt="Steak hibachi with fried rice and vegetables (illustrative)"><figcaption>Steak Hibachi</figcaption></button>
+<button class="wide" data-cap="Blasian Salad"><img src="assets/salad.jpg" alt="Salad topped with hibachi shrimp (illustrative)"><figcaption>Blasian Salad</figcaption></button>
+<button data-cap="Blasian-Aid"><img src="assets/aid.jpg" alt="Red house-made drink with lemon (illustrative)"><figcaption>Blasian-Aid</figcaption></button>
+<button class="wide" data-cap="The Trio"><img src="assets/hero.jpg" alt="Full hibachi plate with steak, chicken, shrimp, rice and noodles (illustrative)"><figcaption>The Trio</figcaption></button>
+<button class="wide" data-cap="Veggie Hibachi"><img src="assets/veggie.jpg" alt="Veggie fried rice plate (illustrative)"><figcaption>Veggie Hibachi</figcaption></button>
+<a class="gal-tile wide" href="#visit"><strong>Come see the <em>real plates.</em></strong><span>Every photo here is illustrative. The real thing is in Obetz and Columbus — plan your visit →</span></a>
+</div>
+</div></section>
 
-<section id="story">
- <div class="wrap story-grid">
-  <div class="story-photo reveal">
-   <img class="main" src="assets/hero.jpg" alt="Hibachi plate with steak, chicken, shrimp, rice and noodles">
-   <div class="stamp"><small>Obetz</small>Opened 17 Dec 2026</div>
-  </div>
-  <div class="story-copy reveal">
-   <p class="eyebrow dark">Our story</p>
-   <h2>From a food cart <em>to two restaurants.</em></h2>
-   <p>Co-founders <strong>Joe Russell and Kosal Long</strong> started Blasian Grill as a food cart in <strong>2017</strong>, grew it into a food truck, then opened the first restaurant at <strong>801 Harrisburg Pike in Columbus in 2024</strong>.</p>
-   <p>On <strong>December 17, 2026</strong>, the ribbon was cut on restaurant number two at Orchard 38 in Obetz. Same grill, same yum yum — a new neighbourhood to feed.</p>
-   <div class="route">
-    <div><b>Columbus</b><small>801 Harrisburg Pike</small></div>
-    <div class="arrow"></div>
-    <div><b>Obetz</b><small>4418 Groveport Rd, Unit D</small></div>
-   </div>
-   <div class="stats">
-    <div><b>2017</b><span>the food cart days</span></div>
-    <div><b>2</b><span>restaurants, one grill</span></div>
-    <div><b>17 Dec</b><span>Obetz opening day</span></div>
-   </div>
-  </div>
- </div>
-</section>
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><h2>Why Obetz<br>will <em>come back.</em></h2><p>No slogans. Four plain reasons to stop by.</p></div>
+<div class="why reveal">
+<div class="why-row"><span class="n">01</span><h3>Two homes now</h3><p>Columbus on Harrisburg Pike since 2024, and Obetz on Groveport Rd since 17 December 2026. Whichever side of town you are on, the grill is close.</p></div>
+<div class="why-row"><span class="n">02</span><h3>Feed the whole crew</h3><p>Family packs for about 4–6 people at $50*, and catering pans for 30 from $360*. Office lunch or game day, handled in one order.</p></div>
+<div class="why-row"><span class="n">03</span><h3>Order ahead online</h3><p>Online ordering through Toast is for the Columbus restaurant — order ahead and pick it up hot. For Obetz, come on in.</p></div>
+<div class="why-row"><span class="n">04</span><h3>Built since 2017</h3><p>Cart, then truck, then two restaurants. Joe Russell and Kosal Long have been feeding this city for nine years — Obetz is next.</p></div>
+</div>
+</div></section>
 
-<section id="gallery" style="padding-top:0">
- <div class="wrap">
-  <div class="sec-head center reveal">
-   <p class="eyebrow dark">Gallery</p>
-   <h2>Hot grill, <em>full plates</em></h2>
-   <p>A look at the food. Photos are illustrative — come and see the real thing.</p>
-  </div>
-  <div class="gal">
-   <figure class="tall reveal" data-cap="Blasian Wings"><img src="assets/wings.jpg" alt="Glazed jumbo wings"><figcaption>Blasian Wings</figcaption></figure>
-   <figure class="wide reveal" data-cap="The Trio — steak, chicken and shrimp"><img src="assets/trio.jpg" alt="Trio hibachi plate"><figcaption>The Trio</figcaption></figure>
-   <figure class="reveal" data-cap="Blasian Noodles"><img src="assets/noodles.jpg" alt="Stir-fried noodles"><figcaption>Blasian Noodles</figcaption></figure>
-   <figure class="reveal" data-cap="Veggie spring rolls"><img src="assets/rolls.jpg" alt="Vegetable spring rolls"><figcaption>Spring rolls</figcaption></figure>
-   <figure class="wide reveal" data-cap="Salmon hibachi"><img src="assets/salmon.jpg" alt="Salmon hibachi plate"><figcaption>Salmon hibachi</figcaption></figure>
-   <figure class="wide reveal" data-cap="Chicken hibachi"><img src="assets/chicken2.jpg" alt="Chicken hibachi plate"><figcaption>Chicken hibachi</figcaption></figure>
-   <figure class="wide reveal" data-cap="Blasian-Aid"><img src="assets/aid.jpg" alt="Blasian-Aid drink"><figcaption>Blasian-Aid</figcaption></figure>
-  </div>
- </div>
-</section>
+<section class="loc-sec" id="visit"><div class="wrap">
+<div class="sec-head reveal"><h2>Two doors,<br><em>same welcome.</em></h2><p style="color:var(--ivory-70)">Monday–Saturday.* Daily hours for each location are to be confirmed by the owner.</p></div>
+<div class="loc-grid">
+<article class="station new reveal">
+<span class="flag">New · Opened 17 Dec 2026</span>
+<h3>Obetz</h3>
+<address>Orchard 38<br>4418 Groveport Rd, Unit D<br>Obetz, OH 43207</address>
+<p class="meta">The second home. Come and say hello.<br>Online ordering is currently for the Columbus location.</p>
+<div class="row">
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=4418+Groveport+Rd+Unit+D+Obetz+OH+43207" target="_blank" rel="noopener">Get Directions</a>
+<a class="btn light-ghost" href="https://order.toasttab.com/online/blasiangrill-801-harrisburg-pike" target="_blank" rel="noopener">Order Online — Columbus</a>
+</div></article>
+<article class="station reveal">
+<span class="flag plain">The original · Since 2024</span>
+<h3>Columbus</h3>
+<address>801 Harrisburg Pike<br>Columbus, OH</address>
+<p class="meta">Phone (Columbus): <a href="tel:+16147380409">614-738-0409</a><br>Email: <a href="mailto:BlasianGrill@gmail.com">BlasianGrill@gmail.com</a></p>
+<div class="row">
+<a class="btn light-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=801+Harrisburg+Pike+Columbus+OH" target="_blank" rel="noopener">Get Directions</a>
+<a class="btn" href="https://order.toasttab.com/online/blasiangrill-801-harrisburg-pike" target="_blank" rel="noopener">Order Online — Columbus</a>
+<a class="btn light-ghost" href="https://www.instagram.com/blasiangrill" target="_blank" rel="noopener">@blasiangrill</a>
+</div></article>
+</div>
+</div></section>
 
-<section class="why-sec" id="why">
- <div class="wrap">
-  <div class="sec-head reveal">
-   <p class="eyebrow dark">Why us</p>
-   <h2>Why Obetz <em>will come back</em></h2>
-  </div>
-  <div class="why">
-   <div class="why-card reveal"><div class="num">01</div><h3>Made to order</h3><p>Chicken, NY strip, shrimp, salmon or veggies — cooked on the grill when you order it.</p></div>
-   <div class="why-card reveal"><div class="num">02</div><h3>Yum yum, plenty of it</h3><p>The sauce everyone asks about, with spicy yum yum, ginger, teriyaki and chili on the side.</p></div>
-   <div class="why-card reveal"><div class="num">03</div><h3>Feed the whole crew</h3><p>Family packs for 4–6 and catering pans for 30 — office lunch or game day, handled.</p></div>
-   <div class="why-card reveal"><div class="num">04</div><h3>Two homes now</h3><p>Columbus on Harrisburg Pike and the new Obetz spot on Groveport Rd, open Monday–Saturday.*</p></div>
-  </div>
- </div>
-</section>
-
-<section id="visit">
- <div class="wrap">
-  <div class="sec-head reveal">
-   <p class="eyebrow dark">Visit us</p>
-   <h2>Two doors, <em>same welcome</em></h2>
-  </div>
-  <div class="visit">
-   <div class="loc new reveal">
-    <small>New · Obetz, Ohio</small>
-    <h3>Groveport Road</h3>
-    <address>4418 Groveport Rd, Unit D<br>Obetz, OH 43207</address>
-    <p>Opened December 17, 2026 at Orchard 38. Open Monday–Saturday.* Order ahead online through Toast.</p>
-    <div class="row">
-     <a class="btn btn-terra" href="https://www.google.com/maps/search/?api=1&amp;query=4418+Groveport+Rd+Unit+D+Obetz+OH+43207" target="_blank" rel="noopener">Get Directions</a>
-     <a class="btn btn-outline" href="https://order.toasttab.com/online/blasians-hibachi-obetz-4396-groveport-rd" target="_blank" rel="noopener">Order Online</a>
-    </div>
-   </div>
-   <div class="loc old reveal">
-    <small>The original · Columbus, Ohio</small>
-    <h3>Harrisburg Pike</h3>
-    <address>801 Harrisburg Pike<br>Columbus, OH</address>
-    <p>Where the restaurant story started in 2024 — and still serving. Original location phone: <a href="tel:+16147380409"><strong>614-738-0409</strong></a>.</p>
-    <div class="row">
-     <a class="btn btn-green" href="https://www.google.com/maps/search/?api=1&amp;query=801+Harrisburg+Pike+Columbus+OH" target="_blank" rel="noopener">Get Directions</a>
-     <a class="btn btn-outline" style="border-color:var(--espresso);color:var(--espresso);background:transparent" href="https://www.instagram.com/blasiangrill" target="_blank" rel="noopener">@blasiangrill</a>
-    </div>
-   </div>
-  </div>
- </div>
-</section>
-
-<section style="padding-top:0">
- <div class="wrap">
-  <div class="sec-head center reveal">
-   <p class="eyebrow dark">Good to know</p>
-   <h2>Before <em>you come</em></h2>
-  </div>
-  <div class="faq">
-   <details><summary>Where exactly is the Obetz restaurant?</summary><p>4418 Groveport Rd, Unit D, Obetz, OH 43207, in the Orchard 38 development. Tap “Get Directions” above and your maps app will take you there.</p></details>
-   <details><summary>When are you open?</summary><p>Both restaurants are open Monday through Saturday.* Daily hours can change, so check Instagram @blasiangrill or call the original location at 614-738-0409 to be sure.</p></details>
-   <details><summary>Can I order ahead?</summary><p>Yes — the Obetz restaurant takes online orders through Toast. Tap “Order Online” at the top of this page.</p></details>
-   <details><summary>Do you cater?</summary><p>Yes. Catering pans serve 30, pan style, with rice, a zucchini-mushroom-onion vegetable medley and yum yum sauce — chicken from $360*, NY strip or shrimp from $480*. Email BlasianGrill@gmail.com to plan it.</p></details>
-   <details><summary>Are these the final prices?</summary><p>Prices shown are guide prices from the online menu, marked with *. The owner will confirm the full menu and prices for both locations.</p></details>
-  </div>
- </div>
-</section>
+<section id="faq"><div class="wrap">
+<div class="sec-head reveal"><h2 class="h2-ember-solid">Before<br>you <em>come.</em></h2></div>
+<div class="faq-grid"><div class="faq reveal">
+<details><summary>Where exactly is the Obetz restaurant?</summary><p>At Orchard 38, 4418 Groveport Rd, Unit D, Obetz, OH 43207. It opened on December 17, 2026 — the second Blasian Grill, after the original at 801 Harrisburg Pike in Columbus.</p></details>
+<details><summary>When are you open?</summary><p>Monday to Saturday.* The exact daily hours are still to be confirmed by the owner, so check <a href="https://www.instagram.com/blasiangrill" target="_blank" rel="noopener">@blasiangrill</a> on Instagram before a special trip.</p></details>
+<details><summary>Can I order ahead?</summary><p>Yes — online ordering through Toast is for the Columbus restaurant: <a href="https://order.toasttab.com/online/blasiangrill-801-harrisburg-pike" target="_blank" rel="noopener">Order Online — Columbus</a>. You can also call Columbus on <a href="tel:+16147380409">614-738-0409</a>. For Obetz, come on in.</p></details>
+<details><summary>Do you cater?</summary><p>Yes. Catering pans serve 30, pan style, with rice, a zucchini-mushroom-onion vegetable medley and yum yum sauce — chicken from $360*, NY strip or shrimp from $480*. Email <a href="mailto:BlasianGrill@gmail.com">BlasianGrill@gmail.com</a> to plan it.</p></details>
+<details><summary>Are these the final prices?</summary><p>Prices shown are guide prices from the online menu, marked with *. The owner will confirm the full menu and prices for both locations.</p></details>
+</div>
+<aside class="faq-side reveal" aria-label="Visit information">
+<h3>Plan your <em>visit.</em></h3>
+<p><b>Obetz — now open</b><br>Orchard 38, 4418 Groveport Rd, Unit D, Obetz, OH 43207</p>
+<p><b>Columbus — since 2024</b><br>801 Harrisburg Pike, Columbus, OH<br><a href="tel:+16147380409">614-738-0409</a></p>
+<div class="rule"></div>
+<p><b>Hours:</b> Monday–Saturday.* Daily hours to be confirmed by the owner.</p>
+<p><b>Online ordering</b> is for Columbus: <a href="https://order.toasttab.com/online/blasiangrill-801-harrisburg-pike" target="_blank" rel="noopener">Order Online — Columbus</a></p>
+<p><b>Catering:</b> <a href="mailto:BlasianGrill@gmail.com">BlasianGrill@gmail.com</a></p>
+</aside>
+</div>
+</div></section>
 
 <div class="final">
- <div class="final-bg"><img src="assets/grill.jpg" alt=""></div>
- <div class="wrap reveal">
-  <p class="eyebrow light" style="justify-content:center">Now open in Obetz</p>
-  <h2>Come hungry.<br><em>Leave full.</em></h2>
-  <p>4418 Groveport Rd, Unit D, Obetz — open Monday–Saturday.* Two restaurants, one grill, plenty of yum yum.</p>
-  <div class="row">
-   <a class="btn btn-terra" href="https://order.toasttab.com/online/blasians-hibachi-obetz-4396-groveport-rd" target="_blank" rel="noopener">Order in Obetz</a>
-   <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=4418+Groveport+Rd+Unit+D+Obetz+OH+43207" target="_blank" rel="noopener">Get Directions</a>
-  </div>
- </div>
+<div class="wrap reveal">
+<p class="kick">Obetz · Columbus · Since 2017 cart</p>
+<h2>Come hungry.<br><em style="color:var(--ember)">Leave full.</em></h2>
+<p>Now open in Obetz at 4418 Groveport Rd, Unit D — and still serving in Columbus. See you at the grill.</p>
+<div class="row">
+<a class="btn light-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=4418+Groveport+Rd+Unit+D+Obetz+OH+43207" target="_blank" rel="noopener">Get Directions to Obetz</a>
+<a class="btn" href="https://order.toasttab.com/online/blasiangrill-801-harrisburg-pike" target="_blank" rel="noopener">Order Online — Columbus</a>
+</div></div></div>
+</main>
+
+<footer><div class="wrap">
+<div class="foot">
+<div><a class="brand" href="#top">Blasian<span>.</span><small>Grill Hibachi</small></a>
+<p>Hibachi plates, wings, family packs and catering — from a 2017 food cart to two restaurants.</p></div>
+<div><h4>Visit</h4><ul>
+<li>Obetz · 4418 Groveport Rd, Unit D, OH 43207</li>
+<li>Columbus · 801 Harrisburg Pike, OH</li>
+<li>Monday–Saturday* · hours to be confirmed</li></ul></div>
+<div><h4>Connect</h4><ul>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#story">Our story</a></li>
+<li><a href="https://www.instagram.com/blasiangrill" target="_blank" rel="noopener">Instagram · @blasiangrill</a></li>
+<li><a href="mailto:BlasianGrill@gmail.com">BlasianGrill@gmail.com</a></li>
+<li><a href="tel:+16147380409">614-738-0409 (Columbus)</a></li></ul></div>
 </div>
+<div class="foot-base">
+<span>Independent concept redesign — not affiliated with Blasian Grill. Concept demo only.</span>
+<span>Food photos are illustrative. *Hours and prices to be confirmed by the owner.</span>
+</div>
+</div></footer>
 
-<footer>
- <div class="wrap">
-  <div class="foot">
-   <div>
-    <a class="wordmark" href="#">Blasian Grill <em>Hibachi</em></a>
-    <p style="margin-top:.8rem">Obetz · 4418 Groveport Rd, Unit D, OH 43207<br>Columbus · 801 Harrisburg Pike, OH<br><a href="mailto:BlasianGrill@gmail.com">BlasianGrill@gmail.com</a></p>
-   </div>
-   <nav class="foot-links"><a href="#menu">Menu</a><a href="#story">Story</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><a href="https://www.instagram.com/blasiangrill" target="_blank" rel="noopener">@blasiangrill</a></nav>
-  </div>
-  <div class="foot-base">
-   <span>Independent concept redesign — not affiliated with Blasian Grill. Not the official website.</span>
-   <span>Food photos are illustrative. *Hours and prices to be confirmed by the owner.</span>
-  </div>
- </div>
-</footer>
-
-<div class="lb" id="lb"><button id="lbClose" aria-label="Close">✕</button><img id="lbImg" src="" alt=""><p id="lbCap"></p></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+<button id="lbClose" aria-label="Close photo viewer">✕</button>
+<img id="lbImg" src="" alt="">
+<p id="lbCap"></p>
+</div>
 <script>
-document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
- document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));t.classList.add('active');
- const f=t.dataset.f;
- document.querySelectorAll('.menu-item').forEach(i=>i.classList.toggle('hide',f!=='all'&&i.dataset.cat!==f));
-}));
-const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
-document.querySelectorAll('.gal figure').forEach(f=>f.addEventListener('click',()=>{
- lbImg.src=f.querySelector('img').src;lbCap.textContent=f.dataset.cap+' · illustrative photo';lb.classList.add('open');
-}));
-document.getElementById('lbClose').addEventListener('click',()=>lb.classList.remove('open'));
-lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open')});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-const revealCheck=()=>document.querySelectorAll('.reveal:not(.in)').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*1.25)el.classList.add('in')});
-addEventListener('scroll',revealCheck,{passive:true});setInterval(revealCheck,700);revealCheck();
+document.documentElement.classList.add('js');
+var tabs=document.querySelectorAll('.tab'),dishes=document.querySelectorAll('.dish');
+tabs.forEach(function(t){t.addEventListener('click',function(){
+tabs.forEach(function(x){x.setAttribute('aria-selected','false')});
+t.setAttribute('aria-selected','true');
+var f=t.getAttribute('data-filter');
+dishes.forEach(function(d){var c=d.getAttribute('data-cat');d.classList.toggle('hide',f!=='all'&&(c==='closing'||c!==f))});
+});});
+var lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
+var lastFocus=null;
+document.querySelectorAll('#gal button').forEach(function(b){b.addEventListener('click',function(){lastFocus=b;
+var img=b.querySelector('img');lbImg.src=img.src;lbImg.alt=img.alt;
+lbCap.textContent=b.getAttribute('data-cap')+' — illustrative photo';
+lb.classList.add('open');document.getElementById('lbClose').focus();
+});});
+function closeLb(){if(!lb.classList.contains('open'))return;lb.classList.remove('open');lbImg.src='';if(lastFocus)lastFocus.focus();}
+document.getElementById('lbClose').addEventListener('click',closeLb);
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb()});
+var els=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+els.forEach(function(el){io.observe(el)});
+setTimeout(function(){els.forEach(function(el){el.classList.add('in')})},2500);
+}else{els.forEach(function(el){el.classList.add('in')})}
 </script>
 </body>
 </html>
